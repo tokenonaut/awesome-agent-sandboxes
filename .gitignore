@@ -1,4 +1,4 @@
-# This checkout also contains the private working archive. Opt in each public file.
+# Track only the files intended for publication.
 *
 !/.gitignore
 !/.gitattributes
