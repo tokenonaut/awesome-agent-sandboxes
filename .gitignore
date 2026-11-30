@@ -55,3 +55,7 @@
 !/community/**/*.csv
 !/community/**/*.json
 !/community/**/*.jsonl
+!/pages/
+!/pages/index.html
+!/pages/overview.css
+!/.github/workflows/pages.yml
