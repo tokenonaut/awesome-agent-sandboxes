@@ -19,6 +19,7 @@
 !/articles/05-readiness.md
 !/data/
 !/data/inventory.csv
+!/data/atlas-coverage.csv
 !/data/startup.csv
 !/data/judge0.csv
 !/data/rollback.csv
@@ -36,6 +37,7 @@
 !/CATALOG.md
 !/docs/
 !/docs/choosing.md
+!/docs/atlas-coverage.md
 !/benchmarks/
 !/benchmarks/startup/
 !/benchmarks/startup/README.md

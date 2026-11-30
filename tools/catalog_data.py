@@ -97,6 +97,36 @@ def validate(rows, inventory, metadata):
                         and len(set(values)) == len(values), f"Invalid {field}: {key}")
 
 
+ATLAS_OUTCOMES = {
+    "executed_bounded_pass": "Scoped runtime test passed",
+    "executed_bounded_failure": "Scoped runtime test failed",
+    "blocked_current_pc_capability": "Blocked by host capabilities",
+    "source_review_only": "Source review only",
+    "not_attempted": "Execution not attempted",
+    "component_only": "Component only",
+    "setup_failure": "Setup failed",
+}
+
+
+def attach_atlas(rows, records):
+    catalog = {row["id"]: row for row in rows}
+    expected = {key for key, row in catalog.items() if row["passing_records"] != ""}
+    seen = set()
+    for record in records:
+        key = record["id"]
+        require(key in expected and key not in seen, f"Unexpected or duplicate atlas ID: {key}")
+        status = record["execution_status"]
+        require(status in ATLAS_OUTCOMES, f"Unknown atlas status: {key}")
+        row = catalog[key]
+        for field in ("passing_records", "failing_records"):
+            require(row[field] == record[field], f"Atlas and inventory counts differ: {key}")
+        for field in ("test_records", "component_records"):
+            require(re.fullmatch(r"[0-9]+", record[field]), f"Invalid atlas count: {key}")
+        row["atlas_status"] = status
+        seen.add(key)
+    require(expected == seen, "Archived inventory and atlas IDs differ")
+
+
 def load(root=ROOT):
     with (root / "data/resources.csv").open(encoding="utf-8", newline="") as stream:
         reader = csv.DictReader(stream)
@@ -107,4 +137,6 @@ def load(root=ROOT):
                      for row in csv.DictReader(stream)}
     metadata = json.loads((root / "data/resource-metadata.json").read_text(encoding="utf-8"))
     validate(rows, inventory, metadata)
+    with (root / "data/atlas-coverage.csv").open(encoding="utf-8", newline="") as stream:
+        attach_atlas(rows, csv.DictReader(stream))
     return rows, metadata

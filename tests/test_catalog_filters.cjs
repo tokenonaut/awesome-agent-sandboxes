@@ -19,3 +19,11 @@ test("distinguishes a documented requirement from missing metadata", () => {
   assert.equal(check(known, "host=unknown"), false);
   assert.equal(check(unknown, ""), true);
 });
+
+test("combines an atlas outcome with text search and keeps unassessed listings discoverable", () => {
+  const item = { ...known, atlas_status: "component_only" };
+  assert.equal(check(item, "q=Kata&outcome=component_only"), true);
+  assert.equal(check(item, "outcome=source_review_only"), false);
+  assert.equal(check(unknown, "outcome=component_only"), false);
+  assert.equal(check(unknown, ""), true);
+});

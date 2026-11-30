@@ -4,7 +4,7 @@ import argparse
 import json
 from collections import Counter
 
-from catalog_data import CATEGORIES, FACETS, ROOT, load
+from catalog_data import ATLAS_OUTCOMES, CATEGORIES, FACETS, ROOT, load
 
 GUIDE = "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main"
 FIELD_LABELS = {"deployment": "Deployment", "interface": "Interface", "host": "Host requirements",
@@ -30,7 +30,7 @@ def render_markdown(rows, metadata):
     lines = [
         "# Sandbox resource directory", "",
         f"{len(rows)} catalog entries. [Choose a Sandbox](docs/choosing.md) · "
-        "[Evidence](EVIDENCE.md) · [Contribute](CONTRIBUTING.md)", "",
+        "[Atlas coverage](docs/atlas-coverage.md) · [Evidence](EVIDENCE.md) · [Contribute](CONTRIBUTING.md)", "",
         "Inclusion does not certify security. Historical records describe specific profiles. "
         "The separate startup table has 50 gVisor trials despite its zero inventory counters.", "",
         "Source availability describes an HTTP response on its recorded date. "
@@ -50,6 +50,8 @@ def render_markdown(rows, metadata):
                           f"{row['description']} [Project source]({row['url']})", "",
                           f"- Source availability: {availability(row)}.",
                           f"- Archived coverage: {coverage(row)}."])
+            if row.get("atlas_status"):
+                lines.append(f"- Atlas outcome: {ATLAS_OUTCOMES[row['atlas_status']]}.")
             if entry:
                 for field, label in FIELD_LABELS.items():
                     value = ", ".join(entry.get(field, ())) or "Unknown"
@@ -79,10 +81,11 @@ def render_web(rows, metadata):
             **{field: row[field] for field in ("id", "name", "category", "description", "url")},
             "availability": availability(row),
             "coverage": coverage(row),
+            "atlas_status": row.get("atlas_status"),
             "metadata": metadata.get(key, {}),
             "catalog_url": f"{GUIDE}/CATALOG.md#resource-{key}",
         })
-    payload = {"categories": CATEGORIES, "labels": FIELD_LABELS, "facets": FACETS, "resources": resources}
+    payload = {"atlas_outcomes": ATLAS_OUTCOMES, "categories": CATEGORIES, "labels": FIELD_LABELS, "facets": FACETS, "resources": resources}
     return json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
 
 

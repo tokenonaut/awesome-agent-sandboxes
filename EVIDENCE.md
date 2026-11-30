@@ -6,6 +6,10 @@ Edition: 2026-11-30. Scope: reanalysis of supplied exports.
 
 I checked the original October 24 JSONL files and startup driver. All 300 timing values in the existing gVisor and Kata CSV match their original records. The publication adds 450 trials and records the original file hashes. The November review below describes its earlier evidence set. [Workstation results and verification](community/ryzen-9800x3d-wsl2/README.md)
 
+## Atlas coverage
+
+The [atlas coverage extract](docs/atlas-coverage.md) preserves the assigned execution outcome for each of the 185 catalog IDs. Its passing and failing runtime counts match the archived inventory for every candidate.
+
 ## What was checked
 
 The five CSV datasets are byte-identical in the supplied research and catalog archives. The recount script reproduces the reported aggregate numbers. No live runtime experiment was performed during this editorial review.
