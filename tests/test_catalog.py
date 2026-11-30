@@ -7,7 +7,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 
 from build_catalog import outputs
-from catalog_data import validate
+from catalog_data import validate, validate_result
 
 
 class CatalogTests(unittest.TestCase):
@@ -38,6 +38,21 @@ class CatalogTests(unittest.TestCase):
         self.row["url"] = "https:///docs"
         with self.assertRaisesRegex(ValueError, "Invalid category or URL"):
             validate([self.row], {}, self.metadata)
+
+    def test_atlas_result_preserves_missing_times_and_setup_failure(self):
+        result = {"checked": "Started the guest.", "issue": "Image unavailable.",
+                  "checks": {"preflight": {"blocked": 1}},
+                  "measurements": [{"source": "prior.sample.performance[0]", "series": "archive",
+                                    "n": 1, "succeeded": 0}]}
+        validate_result("sample", result, 1)
+        self.row.update(atlas_result=result, atlas_status="setup_failure")
+        rendered = outputs([self.row], self.metadata)
+        for document in rendered.values():
+            self.assertIn("Image unavailable.", document)
+            self.assertIn("0 succeeded", document)
+            self.assertNotIn("p50 0 ms", document)
+        with self.assertRaisesRegex(ValueError, "check count differs"):
+            validate_result("sample", result, 2)
 
     def test_output_is_order_independent_and_keeps_stable_anchor(self):
         other = dict(self.row, id="earlier", name="Earlier")

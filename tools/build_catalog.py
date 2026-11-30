@@ -4,7 +4,7 @@ import argparse
 import json
 from collections import Counter
 
-from catalog_data import ATLAS_OUTCOMES, CATEGORIES, FACETS, ROOT, load
+from catalog_data import ATLAS_OUTCOMES, CATEGORIES, CHECK_KINDS, FACETS, ROOT, load
 
 GUIDE = "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main"
 FIELD_LABELS = {"deployment": "Deployment", "interface": "Interface", "host": "Host requirements",
@@ -22,6 +22,34 @@ def coverage(row):
     if not row["passing_records"] and not row["failing_records"]:
         return "Outside the archived inventory"
     return f"{row['passing_records']} passing, {row['failing_records']} failing records"
+
+
+def measurement_text(series):
+    counts = f"n={series['n']}"
+    if "succeeded" in series:
+        counts += f", {series['succeeded']} succeeded"
+    values = []
+    for field in ("p50", "p95", "min", "max"):
+        value = series.get(field + "_ms")
+        if value is not None:
+            number = f"{value:,.3f}".rstrip("0").rstrip(".")
+            values.append(f"{field} {number} ms")
+    return " · ".join([series["series"], counts, *values])
+
+
+def atlas_card(row):
+    result = row.get("atlas_result")
+    if result is None:
+        return None
+    checks = []
+    for kind, label in CHECK_KINDS.items():
+        counts = result["checks"].get(kind)
+        if counts:
+            outcomes = ", ".join(f"{counts[status]} {status}"
+                                 for status in ("pass", "fail", "blocked", "partial") if status in counts)
+            checks.append(f"{label} ({outcomes})")
+    return {"checked": result["checked"], "issue": result.get("issue"),
+            "checks": checks, "measurements": [measurement_text(s) for s in result["measurements"]]}
 
 
 def render_markdown(rows, metadata):
@@ -52,6 +80,20 @@ def render_markdown(rows, metadata):
                           f"- Archived coverage: {coverage(row)}."])
             if row.get("atlas_status"):
                 lines.append(f"- Atlas outcome: {ATLAS_OUTCOMES[row['atlas_status']]}.")
+            result = atlas_card(row)
+            if result:
+                lines.extend(["", "**Atlas test results**", "", result["checked"]])
+                if result["issue"]:
+                    lines.extend(["", "Failure or limitation: " + result["issue"]])
+                if result["checks"]:
+                    lines.extend(["", " · ".join(result["checks"])])
+                if result["measurements"]:
+                    lines.extend(["", "<details><summary>Measurement records</summary>", ""])
+                    lines.extend("- " + line for line in result["measurements"])
+                    lines.extend(["", "</details>"])
+                else:
+                    lines.extend(["", "No additional structured timing series in this atlas extract."])
+                lines.append("")
             if entry:
                 for field, label in FIELD_LABELS.items():
                     value = ", ".join(entry.get(field, ())) or "Unknown"
@@ -82,6 +124,7 @@ def render_web(rows, metadata):
             "availability": availability(row),
             "coverage": coverage(row),
             "atlas_status": row.get("atlas_status"),
+            "atlas_result": atlas_card(row),
             "metadata": metadata.get(key, {}),
             "catalog_url": f"{GUIDE}/CATALOG.md#resource-{key}",
         })

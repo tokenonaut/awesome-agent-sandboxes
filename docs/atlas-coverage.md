@@ -16,4 +16,12 @@ The November 29, 2026 Sandbox Atlas contains 185 candidate records, including 18
 
 The [coverage CSV](../data/atlas-coverage.csv) is a projection of the atlas registry, joined to the directory by stable ID. It preserves the atlas name, execution status, total number of test records, component record count and passing and failing runtime counts. Total test records include setup and preflight checks. Component counts can overlap other counts. Each count refers to the November 29 snapshot. A separate [workstation report](../community/ryzen-9800x3d-wsl2/README.md) covers the October startup trials, including gVisor.
 
+## Reading a result card
+
+Each candidate has a description of its workload or source review. Where an attempt stopped, the card identifies the affected profile and the recorded failure or missing prerequisite. Individual check counts cover setup, components and runtime observations. An unsuccessful fixture can appear alongside a successful later run.
+
+The [machine-readable results](../data/atlas-results.json) retain the original registry location for each measurement row. The tables separate verified November series, recounted historical series, matched calculations and archived performance records. Different sections can refer to the same experiment. Keep their sample sizes separate. Archived rows marked **excluded series** retain their attempt and success counts. Only series with a usable timing field display latency percentiles.
+
+The timing unit is milliseconds. The metric name identifies the end of the clock. Readiness, completion, snapshot restore and full tool-call latency measure different intervals. A burst value is a per-trial statistic for the reported batch. The matched-calculation fixtures show the median and range of five inputs. Pilot timings, storage measurements and other single observations appear in the workload description where relevant. Exact machine-readable values are preserved at the precision supplied by the atlas.
+
 The source is `sandbox-atlas.html`, registry schema `sol-closure-atlas-v1`, evidence timestamp `2026-11-29T02:09:49.396339+00:00`. Its SHA-256 is `2547fa9068e3e15a1d47727db5e3cfa3e9879596b12b8cf0314121a5915fd33b`. This public extract records research coverage. The atlas marks full security audits incomplete.

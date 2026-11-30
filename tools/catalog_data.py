@@ -2,6 +2,7 @@
 
 import csv
 import json
+import math
 import re
 from datetime import date
 from pathlib import Path
@@ -108,9 +109,52 @@ ATLAS_OUTCOMES = {
 }
 
 
-def attach_atlas(rows, records):
+CHECK_KINDS = {
+    "preflight": "Prerequisites", "runtime_lifecycle": "Runtime lifecycle",
+    "runtime_security": "Scoped policy checks", "performance": "Performance",
+    "component": "Components", "runtime_component": "Runtime components",
+    "snapshot": "Snapshots", "harness_validation": "Test fixture",
+    "source_review": "Source review", "setup_failure": "Setup attempts",
+}
+
+
+def validate_result(key, result, expected_count):
+    require(isinstance(result, dict) and isinstance(result.get("checked"), str)
+            and result["checked"].strip(), f"Missing atlas result: {key}")
+    require("issue" not in result or isinstance(result["issue"], str)
+            and result["issue"].strip(), f"Invalid atlas issue: {key}")
+    checks = result.get("checks")
+    require(isinstance(checks, dict) and checks.keys() <= CHECK_KINDS.keys(),
+            f"Invalid atlas checks: {key}")
+    total = 0
+    for counts in checks.values():
+        require(isinstance(counts, dict) and counts
+                and counts.keys() <= {"pass", "fail", "partial", "blocked"}
+                and all(type(n) is int and n > 0 for n in counts.values()),
+                f"Invalid check outcomes: {key}")
+        total += sum(counts.values())
+    require(total == expected_count, f"Atlas check count differs: {key}")
+    require(isinstance(result.get("measurements"), list), f"Invalid measurement list: {key}")
+    for series in result["measurements"]:
+        require(isinstance(series, dict) and {"source", "series", "n"} <= series.keys()
+                and series.keys() <= {"source", "series", "n", "succeeded", "min_ms",
+                                      "max_ms", "p50_ms", "p95_ms"},
+                f"Invalid measurement fields: {key}")
+        require(all(isinstance(series[k], str) and series[k] for k in ("source", "series"))
+                and type(series["n"]) is int and series["n"] >= 0,
+                f"Invalid measurement identity or sample size: {key}")
+        if "succeeded" in series:
+            require(type(series["succeeded"]) is int and 0 <= series["succeeded"] <= series["n"],
+                    f"Invalid success count: {key}")
+        times = [series[k] for k in ("min_ms", "p50_ms", "p95_ms", "max_ms") if k in series]
+        require(all(type(v) in (float, int) and math.isfinite(v) and v >= 0 for v in times)
+                and times == sorted(times), f"Invalid timing: {key}")
+
+
+def attach_atlas(rows, records, details):
     catalog = {row["id"]: row for row in rows}
     expected = {key for key, row in catalog.items() if row["passing_records"] != ""}
+    require(isinstance(details, dict) and details.keys() == expected, "Atlas result IDs differ")
     seen = set()
     for record in records:
         key = record["id"]
@@ -122,6 +166,8 @@ def attach_atlas(rows, records):
             require(row[field] == record[field], f"Atlas and inventory counts differ: {key}")
         for field in ("test_records", "component_records"):
             require(re.fullmatch(r"[0-9]+", record[field]), f"Invalid atlas count: {key}")
+        validate_result(key, details[key], int(record["test_records"]))
+        row["atlas_result"] = details[key]
         row["atlas_status"] = status
         seen.add(key)
     require(expected == seen, "Archived inventory and atlas IDs differ")
@@ -137,6 +183,7 @@ def load(root=ROOT):
                      for row in csv.DictReader(stream)}
     metadata = json.loads((root / "data/resource-metadata.json").read_text(encoding="utf-8"))
     validate(rows, inventory, metadata)
+    details = json.loads((root / "data/atlas-results.json").read_text(encoding="utf-8"))
     with (root / "data/atlas-coverage.csv").open(encoding="utf-8", newline="") as stream:
-        attach_atlas(rows, csv.DictReader(stream))
+        attach_atlas(rows, csv.DictReader(stream), details)
     return rows, metadata
