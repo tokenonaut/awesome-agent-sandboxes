@@ -4,7 +4,7 @@
 
 Choose an execution environment by its workload, isolation requirements and recovery contract. This repository pairs a directory of 185 candidates with five studies of archived experiment data.
 
-Start with [the five articles](#five-engineering-questions), [the workload guide](docs/choosing.md), or [the catalog](CATALOG.md).
+[Read the Agent Sandboxes overview](https://tokenonaut.github.io/awesome-agent-sandboxes/). Start with [the five articles](#five-engineering-questions), [the workload guide](docs/choosing.md), or [the catalog](CATALOG.md).
 
 ## Evidence you can inspect
 
