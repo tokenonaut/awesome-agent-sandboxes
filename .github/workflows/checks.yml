@@ -22,7 +22,9 @@ jobs:
           python3 tools/build_catalog.py --check
           python3 tools/check_catalog.py
       - name: Recount published measurements
-        run: python3 tools/recount.py
+        run: |
+          python3 tools/recount.py
+          python3 tools/recount_workstation.py
       - name: Check catalog filters
         run: node --test tests/test_catalog_filters.cjs
       - name: Run unit tests

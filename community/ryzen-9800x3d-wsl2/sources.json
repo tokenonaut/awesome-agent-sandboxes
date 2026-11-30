@@ -1,0 +1,57 @@
+{
+  "agent-sandbox": {
+    "file": "agent-sandbox-fresh.jsonl",
+    "count": 50,
+    "sha256": "c497a8cb376715e3e2a7b6afa29349a89640cc920d3528f0e2bf25352fb6765d"
+  },
+  "agent-sandbox-gvisor": {
+    "file": "agent-sandbox-gvisor-fresh.jsonl",
+    "count": 50,
+    "sha256": "05fbbe36401875eb5d8d5e71dd546acdb8ea7c01329babebcad243350201ccff"
+  },
+  "boxlite": {
+    "file": "boxlite-fresh.jsonl",
+    "count": 50,
+    "sha256": "cb39dcd92b1a70fd0ec6d519cddf74676c7fbb9a9d295b34113df457d88c9b1f"
+  },
+  "docker-local": {
+    "file": "docker-local-fresh.jsonl",
+    "count": 50,
+    "sha256": "894aed7b63fa22104d0c81eb4145eff6cb7d9b923a9f1ead26e987cfb5784950"
+  },
+  "gvisor": {
+    "file": "gvisor-fresh.jsonl",
+    "count": 50,
+    "sha256": "f2bc24046f5bc83c6a0d992f9d0f7f18000b2083f40e8aa73cf61d970a6f6ab2"
+  },
+  "ironclaw": {
+    "file": "ironclaw-fresh.jsonl",
+    "count": 50,
+    "sha256": "6533de1419081060aca614cd36862934956eb6eb3e1b532cccb19d12f7e67c4f"
+  },
+  "kata": {
+    "file": "kata-fresh.jsonl",
+    "count": 50,
+    "sha256": "86dbe5a525123a456b4d69c5e1cead7099b62ab0ef8704075b904614b969ce65"
+  },
+  "microsandbox-cli": {
+    "file": "microsandbox-cli-fresh.jsonl",
+    "count": 50,
+    "sha256": "0ac2180ae321135b514bb04a0d9cf24298cbcba2a47119f086c88048f96d8fe2"
+  },
+  "microsandbox": {
+    "file": "microsandbox-fresh.jsonl",
+    "count": 50,
+    "sha256": "89ed94f0724297b341f792ebb177ae7327d3ce872e6fd652774d2a2607c62a31"
+  },
+  "opensandbox": {
+    "file": "opensandbox-fresh.jsonl",
+    "count": 50,
+    "sha256": "d0ca3ed84b34c09b092948a9a901a20d6125e90d84c1258b2a97ae364b18a94e"
+  },
+  "smolvm": {
+    "file": "smolvm-fresh.jsonl",
+    "count": 50,
+    "sha256": "f29bcf757831d647d440b1f5ca5a429d31c12566b1b694eb75d272f1928c88df"
+  }
+}

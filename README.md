@@ -12,9 +12,9 @@ Catalog inclusion does not certify security. Historical measurements describe sp
 
 ## Evidence you can inspect
 
-The data are field-level exports from October–November 2026 research. This edition checks the exported arithmetic and improves the interpretation. It contains no new runtime benchmark or security assessment.
+I published 550 trials recorded on my Ryzen 7 9800X3D workstation under WSL2. Ten profiles measure startup through the first Python result. IronClaw measures a full one-shot tool call. The report includes per-trial timings, hardware, driver boundaries and a reproducible recount. [Read the workstation benchmark](community/ryzen-9800x3d-wsl2/README.md)
 
-Original raw logs, some component versions and several environment fields are missing. [The evidence register](EVIDENCE.md) identifies each gap. The catalog's recorded outcomes are heterogeneous coverage counters.
+The other research extracts have varying levels of provenance. [The evidence register](EVIDENCE.md) identifies each gap. The catalog's recorded outcomes are heterogeneous coverage counters.
 
 ## Five engineering questions
 
