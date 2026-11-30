@@ -6,7 +6,7 @@ The gVisor inventory row has zero counters while the separate startup table cont
 
 The public tables are field-level extracts from saved lab observations. The recount script uses only these tables. Recounting a result reproduces its arithmetic. Measuring another machine requires fresh trials with the clock boundaries and workload described below.
 
-For a new Docker measurement, use the [startup protocol and runner](benchmarks/startup/README.md). It records its own protocol identifier and environment. Use the [experiment report](.github/ISSUE_TEMPLATE/experiment.md) to submit a repeat or a differing outcome.
+For a new Docker measurement, use the [startup protocol and runner](benchmarks/startup/README.md). It records its own protocol identifier and environment. Use the [Share an experiment](https://github.com/tokenonaut/awesome-agent-sandboxes/issues/new?template=experiment.md) to submit a repeat or a differing outcome.
 
 | Table | Source record in the research archive | Selection and units |
 |---|---|---|

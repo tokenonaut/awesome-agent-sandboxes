@@ -1,0 +1,232 @@
+{
+  "gvisor": {
+    "deployment": [
+      "Self-hosted"
+    ],
+    "interface": [
+      "OCI runtime"
+    ],
+    "host": [
+      "Linux"
+    ],
+    "workloads": [
+      "Container commands"
+    ],
+    "isolation": "Userspace application kernel",
+    "getting_started": "https://gvisor.dev/docs/user_guide/install/",
+    "sources": [
+      "https://gvisor.dev/docs/user_guide/install/",
+      "https://gvisor.dev/docs/"
+    ],
+    "verified_on": "2026-11-30",
+    "host_notes": "The documented installation requires Linux 5.6 or later on x86-64 or ARM64."
+  },
+  "kata-containers": {
+    "deployment": [
+      "Self-hosted"
+    ],
+    "interface": [
+      "OCI runtime"
+    ],
+    "host": [
+      "Linux",
+      "Hardware virtualization"
+    ],
+    "workloads": [
+      "Container commands"
+    ],
+    "isolation": "Lightweight virtual machines",
+    "getting_started": "https://github.com/kata-containers/kata-containers/blob/main/docs/quick-start-guide.md",
+    "sources": [
+      "https://github.com/kata-containers/kata-containers/blob/main/docs/quick-start-guide.md",
+      "https://github.com/kata-containers/kata-containers/blob/main/docs/installation.md"
+    ],
+    "verified_on": "2026-11-30",
+    "host_notes": "KVM is required for the standard Linux configuration. Check nested virtualization when running inside a VM."
+  },
+  "judge0-ce": {
+    "deployment": [
+      "Self-hosted"
+    ],
+    "interface": [
+      "HTTP API"
+    ],
+    "host": [
+      "Docker",
+      "Linux"
+    ],
+    "workloads": [
+      "Code submissions"
+    ],
+    "getting_started": "https://github.com/judge0/judge0/blob/master/CHANGELOG.md#deployment-procedure",
+    "sources": [
+      "https://github.com/judge0/judge0/blob/master/CHANGELOG.md#deployment-procedure",
+      "https://ce.judge0.com/"
+    ],
+    "verified_on": "2026-11-30",
+    "host_notes": "The linked deployment uses Docker Compose on Linux. Check the cgroup requirement for the selected release."
+  },
+  "piston": {
+    "deployment": [
+      "Self-hosted"
+    ],
+    "interface": [
+      "HTTP API"
+    ],
+    "host": [
+      "Docker",
+      "Linux"
+    ],
+    "workloads": [
+      "Code submissions"
+    ],
+    "isolation": "Isolate in the documented Docker deployment",
+    "getting_started": "https://github.com/engineer-man/piston#getting-started",
+    "sources": [
+      "https://github.com/engineer-man/piston#getting-started",
+      "https://github.com/engineer-man/piston#security"
+    ],
+    "verified_on": "2026-11-30",
+    "host_notes": "The all-in-one deployment documents Docker, cgroup v2, and Node.js 15 or later."
+  },
+  "nono": {
+    "deployment": [
+      "Local tool"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "host": [
+      "Linux",
+      "macOS"
+    ],
+    "workloads": [
+      "Local commands"
+    ],
+    "isolation": "Linux Landlock or macOS Seatbelt",
+    "getting_started": "https://nono.sh/docs/quickstart",
+    "sources": [
+      "https://nono.sh/docs/quickstart",
+      "https://www.nono.sh/os-sandbox"
+    ],
+    "verified_on": "2026-11-30",
+    "host_notes": "Platform support depends on Landlock on Linux or Seatbelt on macOS."
+  },
+  "bubblewrap": {
+    "deployment": [
+      "Local tool"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "host": [
+      "Linux",
+      "Linux user namespaces"
+    ],
+    "workloads": [
+      "Local commands"
+    ],
+    "isolation": "Linux namespaces, selected by command flags",
+    "getting_started": "https://github.com/containers/bubblewrap#usage",
+    "sources": [
+      "https://github.com/containers/bubblewrap#usage"
+    ],
+    "verified_on": "2026-11-30",
+    "host_notes": "Unprivileged use requires user namespaces. The selected flags define what a process can access."
+  },
+  "sig-agent-sandbox": {
+    "deployment": [
+      "Self-hosted"
+    ],
+    "interface": [
+      "Kubernetes API"
+    ],
+    "host": [
+      "Kubernetes"
+    ],
+    "workloads": [
+      "Kubernetes sandboxes"
+    ],
+    "getting_started": "https://agent-sandbox.sigs.k8s.io/docs/getting_started/",
+    "sources": [
+      "https://agent-sandbox.sigs.k8s.io/docs/getting_started/",
+      "https://agent-sandbox.sigs.k8s.io/docs/getting_started/install_prerequisites/"
+    ],
+    "verified_on": "2026-11-30",
+    "host_notes": "The getting-started guide requires a Kubernetes cluster and kubectl."
+  },
+  "opensandbox": {
+    "deployment": [
+      "Self-hosted"
+    ],
+    "interface": [
+      "HTTP API"
+    ],
+    "host": [
+      "Docker",
+      "Kubernetes"
+    ],
+    "workloads": [
+      "Container commands",
+      "Kubernetes sandboxes"
+    ],
+    "isolation": "Backend depends on the deployment profile",
+    "getting_started": "https://github.com/opensandbox-group/OpenSandbox#getting-started",
+    "sources": [
+      "https://github.com/opensandbox-group/OpenSandbox#getting-started",
+      "https://github.com/opensandbox-group/OpenSandbox/blob/main/docs/architecture/index.md"
+    ],
+    "verified_on": "2026-11-30",
+    "host_notes": "The local profile uses Docker. The cluster deployment uses Kubernetes."
+  },
+  "wasmtime": {
+    "deployment": [
+      "Embedded",
+      "Local tool"
+    ],
+    "interface": [
+      "CLI",
+      "Library"
+    ],
+    "workloads": [
+      "Wasm extensions"
+    ],
+    "isolation": "WebAssembly sandbox with host-supplied capabilities",
+    "getting_started": "https://docs.wasmtime.dev/cli-install.html",
+    "sources": [
+      "https://docs.wasmtime.dev/cli-install.html",
+      "https://docs.wasmtime.dev/"
+    ],
+    "verified_on": "2026-11-30"
+  },
+  "extism": {
+    "deployment": [
+      "Embedded"
+    ],
+    "interface": [
+      "Library"
+    ],
+    "workloads": [
+      "Wasm extensions"
+    ],
+    "isolation": "WebAssembly plugins with host-provided capabilities",
+    "getting_started": "https://github.com/extism/extism#run-webassembly-in-your-app",
+    "sources": [
+      "https://github.com/extism/extism#run-webassembly-in-your-app"
+    ],
+    "verified_on": "2026-11-30"
+  },
+  "open-interpreter": {
+    "deployment": [
+      "Local tool"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "getting_started": "https://github.com/openinterpreter/openinterpreter#installation",
+    "sources": [
+      "https://github.com/openinterpreter/openinterpreter#installation"
+    ],
+    "verified_on": "2026-11-30"
+  }
+}

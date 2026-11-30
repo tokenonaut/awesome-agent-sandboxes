@@ -1,10 +1,12 @@
 # 185 sandbox candidates: what a passing run actually tells you
 
+[All Studies](../ARTICLES.md) · [Next Study](02-startup.md) · [Choose a Sandbox](../docs/choosing.md)
+
 **Tokenonaut Research · 30 November 2026 · Historical data review**
 
 Choose an agent execution environment by the operation it must support. A successful command, a recovered workspace and an enforced network policy answer different questions.
 
-Our archived inventory contains 185 candidates. Recounting its rows gives 142 entries with at least one runtime record. Of those, 136 have a passing record, and six have failures only. Another 43 have no runtime record in this table.
+The archived inventory contains 185 candidates. Recounting its rows gives 142 entries with at least one runtime record. Of those, 136 have a passing record, and six have failures only. Another 43 have no runtime record in this table.
 
 These are coverage counts from a heterogeneous inventory. They do not establish how many products can safely run your workload.
 
@@ -27,7 +29,7 @@ A missing record also has several possible explanations. The workload may not ha
 
 The gVisor inventory row has zero passing and zero failing records. A separate startup table contains 50 gVisor timing rows.
 
-The available export does not explain that mismatch. We preserve both datasets and their original counts. The inventory therefore measures coverage in one export; it cannot serve as a complete history of every experiment in this repository.
+The available export does not explain that mismatch. Both datasets retain their original counts. The inventory therefore measures coverage in one export; it cannot serve as a complete history of every experiment in this repository.
 
 ## Turn the directory into a shortlist
 
@@ -44,7 +46,7 @@ Then run the smallest test that can reject the candidate for your application. F
 
 ## Evidence and next test
 
-The source is the archived [inventory table](../data/inventory.csv), described in [measurement notes](../METHODOLOGY.md). We verified its arithmetic during this edition. The original per-operation records were not supplied.
+The source is the archived [inventory table](../data/inventory.csv), described in [measurement notes](../METHODOLOGY.md). This edition verifies the arithmetic. The original per-operation records were not supplied.
 
 The next test should connect one inventory row to a versioned command, environment and result. Until then, treat a passing counter as a pointer to investigate.
 

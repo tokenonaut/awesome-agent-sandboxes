@@ -14,11 +14,16 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.11'
       - name: Check generated directory and document links
         run: |
           python3 tools/build_catalog.py --check
           python3 tools/check_catalog.py
       - name: Recount published measurements
         run: python3 tools/recount.py
-      - name: Check startup runner behavior
+      - name: Check catalog filters
+        run: node --test tests/test_catalog_filters.cjs
+      - name: Run unit tests
         run: python3 -m unittest discover -s tests

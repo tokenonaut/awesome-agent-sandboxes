@@ -1,10 +1,14 @@
-# Agent sandboxes: measure the operation your agent needs
+# Awesome Agent Sandboxes
 
-**Tokenonaut Research · Edition 2026-11-30**
+**A Tokenonaut field guide to agent execution environments.**
 
-Choose an execution environment by its workload, isolation requirements and recovery contract. This repository pairs a directory of 185 candidates with five studies of archived experiment data.
+[Tokenonaut](https://tokenonaut.com) · Research · Exploring the limits of AI infrastructure.
 
-[Read the Agent Sandboxes overview](https://tokenonaut.com/awesome-agent-sandboxes/). Start with [the five articles](#five-engineering-questions), [the workload guide](docs/choosing.md), or [the catalog](CATALOG.md).
+I follow the work an agent needs to finish, from running a command to recovering a workspace. Start with the workload, compare requirements and evidence, then open the project’s setup guide.
+
+[Choose a Sandbox](docs/choosing.md) · [Browse the Catalog](CATALOG.md) · [Read the Research](#five-engineering-questions) · [Open the interactive field guide](https://tokenonaut.com/awesome-agent-sandboxes/)
+
+Catalog inclusion does not certify security. Historical measurements describe specific recorded profiles.
 
 ## Evidence you can inspect
 
@@ -50,7 +54,11 @@ The first command recalculates published statistics. The second checks catalog s
 
 The [Docker startup protocol](benchmarks/startup/README.md) records fresh instances, echo completion and Python completion. It produces a new series, not an exact replay of the historical driver.
 
-The [contribution guide](CONTRIBUTING.md) and [experiment template](.github/ISSUE_TEMPLATE/experiment.md) describe how to submit a correction or a run. Include configuration, versions, failures and the event your caller waits for.
+The [contribution guide](CONTRIBUTING.md) and [Share an experiment](https://github.com/tokenonaut/awesome-agent-sandboxes/issues/new?template=experiment.md) describe how to submit a correction or a run. Include configuration, versions, failures and the event your caller waits for.
+
+## Contribute
+
+[Suggest a resource](https://github.com/tokenonaut/awesome-agent-sandboxes/issues/new?template=resource.md) · [Report a correction](https://github.com/tokenonaut/awesome-agent-sandboxes/issues/new?template=correction.md) · [Share an experiment](https://github.com/tokenonaut/awesome-agent-sandboxes/issues/new?template=experiment.md)
 
 ## License
 

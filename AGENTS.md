@@ -13,3 +13,13 @@ Identify primary-source facts, third-party measurements, Tokenonaut measurements
 Check the Git root, remote and existing edits before writing. Preserve unrelated work and use separate worktrees for parallel writers. Keep private paths, credentials and orchestration files outside public changes. Use existing tools and keep technical identifiers literal.
 
 Follow [Contributing](CONTRIBUTING.md) for catalog edits, experiment reports and checks. For substantive changes, report the question, scope, revision, files, checks run, observations, limits and next verification. For presentation changes, inspect rendering, links, anchors, image descriptions, narrow layouts and themes. Review the profile and website listings when introducing a public project.
+
+## Catalog and Pages
+
+Edit `data/resources.csv` and the optional `data/resource-metadata.json`. Follow the [schema](docs/catalog-data.md). Cite official sources and review dates for documented capabilities. Use unknown for missing evidence and leave new historical counters empty. Keep stable IDs, resource anchors and category links.
+
+Update README and the Pages introduction together. Keep navigation labels literal and article navigation consistent. Treat the article files as the source for prose. Reuse approved Tokenonaut design-kit artwork and colors.
+
+Build the Pages artifact with `python tools/build_pages.py _site`. Include all local HTML, stylesheet, script, data and image dependencies in the artifact. Verify the site under `/awesome-agent-sandboxes/`.
+
+Use Python 3.11 or later. Run `python tools/build_catalog.py --check`, `python tools/check_catalog.py`, `python tools/recount.py` and `python -m unittest discover -s tests -v`. Run `node --test tests/test_catalog_filters.cjs` for the web filters. Report source review, browser inspection, unit tests and live runtime experiments as separate checks.

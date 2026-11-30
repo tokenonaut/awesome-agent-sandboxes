@@ -1,5 +1,7 @@
 # File rollback is only one part of agent recovery
 
+[All Studies](../ARTICLES.md) · [Previous Study](03-fanout.md) · [Next Study](05-readiness.md) · [Choose a Sandbox](../docs/choosing.md)
+
 **Tokenonaut Research · 30 November 2026 · Historical data review**
 
 Before promising that an agent can resume after rollback, list the state it must recover. File contents, a running interpreter and external side effects need separate checks.
