@@ -1,6 +1,6 @@
 # Measurement notes
 
-**Edition 2026-11-30: review of archived exports.** Environment and success descriptions below are inherited source reports. This edition verified the arithmetic in the supplied tables. Original raw logs and several runtime versions are absent. No new runtime experiment was performed. See the [evidence register](EVIDENCE.md).
+**Edition 2026-11-30: review of archived exports.** Environment and success descriptions below are inherited source reports. This edition verified the arithmetic in the supplied tables. Original raw logs and several runtime versions are absent. No new runtime experiment was performed. See the [evidence register](EVIDENCE.md). The [December workstation report](community/ryzen-9800x3d-wsl2/README.md) verifies the October startup extract against the original JSONL files and documents the driver clock boundaries.
 
 The gVisor inventory row has zero counters while the separate startup table contains 50 gVisor trials. This unresolved difference limits the inventory to its own exported counters.
 

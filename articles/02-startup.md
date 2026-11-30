@@ -63,6 +63,6 @@ Expected output includes 276 ms and 6,984 ms for `exec_ready_ms`.
 
 The [startup protocol](../benchmarks/startup/README.md) collects a new, separately identified series. It includes a runner and simulated-interface tests. A real gVisor/Kata run of that runner was not performed for this edition.
 
-[Trial data](../data/startup.csv) · [Provenance and missing metadata](../EVIDENCE.md)
+[Full workstation series and source verification](../community/ryzen-9800x3d-wsl2/README.md) · [Trial data](../data/startup.csv) · [Provenance and missing metadata](../EVIDENCE.md)
 
 **Which event ends your startup timer: creation, first output or application readiness?**

@@ -25,6 +25,7 @@
 !/data/cli.csv
 !/tools/
 !/tools/recount.py
+!/tools/recount_workstation.py
 !/tools/check_catalog.py
 !/CONTRIBUTING.md
 !/data/resources.csv
