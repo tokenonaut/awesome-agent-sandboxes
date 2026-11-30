@@ -44,9 +44,12 @@
 !/benchmarks/startup/README.md
 !/assets/
 !/assets/startup.png
+!/assets/atlas-outcomes.png
+!/assets/workstation-python-p95.png
 !/tools/build_catalog.py
 !/tools/measure_startup.py
 !/tools/plot_startup.py
+!/tools/plot_readme.py
 !/tests/
 !/tests/test_measure_startup.py
 !/.github/ISSUE_TEMPLATE/experiment.md

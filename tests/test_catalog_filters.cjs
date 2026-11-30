@@ -1,6 +1,6 @@
 const assert = require("node:assert/strict");
 const test = require("node:test");
-const { matches } = require("../pages/catalog.js");
+const { matches, searchRank, selectedIds } = require("../pages/catalog.js");
 
 const known = { name: "Kata Containers", description: "Runs lightweight virtual machines",
   category: "Container runtimes", metadata: { host: ["Linux", "Hardware virtualization"] } };
@@ -26,4 +26,18 @@ test("combines an atlas outcome with text search and keeps unassessed listings d
   assert.equal(check(item, "outcome=source_review_only"), false);
   assert.equal(check(unknown, "outcome=component_only"), false);
   assert.equal(check(unknown, ""), true);
+});
+
+test("finds deployment fields and ranks a project name ahead of mentions", () => {
+  const match = (item, q) => matches(item, new URLSearchParams({ q }), ["host", "deployment"]);
+  const item = { ...known, id: "kata-containers", metadata: { deployment: ["Self-hosted"] } };
+  assert.equal(match(item, "self hosted kata"), true);
+  assert.equal(match(item, "песочница"), false);
+  assert.ok(searchRank(item, "kata containers") < searchRank({ name: "Other", id: "other" }, "kata containers"));
+});
+
+test("shared comparisons accept three distinct catalog IDs", () => {
+  const ids = new Map(["a", "b", "c", "d"].map(id => [id, id]));
+  assert.deepEqual(selectedIds("missing,a,a,b,c,d", ids), ["a", "b", "c"]);
+  assert.deepEqual(selectedIds("", ids), []);
 });
