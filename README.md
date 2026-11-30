@@ -10,7 +10,7 @@ I follow the work an agent needs to finish, from running a command to recovering
 
 Catalog inclusion does not certify security. Historical measurements describe specific recorded profiles.
 
-The catalog covers all 185 solutions in the November 29 Sandbox Atlas. It includes runtime observations for 142 candidates and records the research outcome for every entry. [Atlas outcomes and data](docs/atlas-coverage.md)
+The catalog covers all 185 solutions in the November 29 Sandbox Atlas. Open **Atlas test results** on any card for its workload, recorded measurements and the reason a run stopped. The atlas has runtime observations for 142 candidates. [Atlas outcomes and data](docs/atlas-coverage.md)
 
 ## Evidence you can inspect
 
