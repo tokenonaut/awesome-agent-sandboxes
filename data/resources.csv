@@ -1,0 +1,186 @@
+id,name,category,url,description,passing_records,failing_records,link_checked_on,link_status
+quickjs,QuickJS,Language runtimes and WebAssembly,https://github.com/bellard/quickjs,Embeddable JavaScript interpreter with host-defined capabilities.,2,0,2026-11-30,200
+isolated-vm,isolated-vm,Language runtimes and WebAssembly,https://github.com/laverdet/isolated-vm,V8 isolate integration for Node.js applications.,4,0,2026-11-30,200
+vm2,vm2,Language runtimes and WebAssembly,https://github.com/patriksimek/vm2,JavaScript sandbox built around Node.js contexts.,2,0,2026-11-30,200
+bvisor,bVisor,Language runtimes and WebAssembly,https://github.com/butter-dot-dev/bvisor,Embedded Bash implementation for agent command execution.,0,1,2026-11-30,200
+wasmtime,Wasmtime,Language runtimes and WebAssembly,https://github.com/bytecodealliance/wasmtime,WebAssembly runtime with WASI capability-based access.,7,0,2026-11-30,200
+wasmer,Wasmer,Language runtimes and WebAssembly,https://github.com/wasmerio/wasmer,WebAssembly runtime supporting WASI and WASIX.,8,0,2026-11-30,200
+wasmedge,WasmEdge,Language runtimes and WebAssembly,https://github.com/WasmEdge/WasmEdge,WebAssembly runtime supporting WASI workloads.,7,0,2026-11-30,200
+extism,Extism,Language runtimes and WebAssembly,https://github.com/extism/extism,WebAssembly plugin runtime for embedding extensions.,7,0,2026-11-30,200
+deno,Deno,Language runtimes and WebAssembly,https://github.com/denoland/deno,"JS permission model, subprocess if explicitly granted.",2,0,2026-11-30,200
+node-permission-model,Node permission model,Language runtimes and WebAssembly,https://github.com/nodejs/node,Node.js runtime permissions for restricting selected capabilities.,2,0,2026-11-30,200
+monty,Monty,Language runtimes and WebAssembly,https://github.com/pydantic/monty,Python interpreter for a restricted subset of the language.,5,0,2026-11-30,200
+conch,conch,Language runtimes and WebAssembly,https://github.com/sd2k/conch,WASM/shell implementation. implementation details need review.,1,1,2026-11-30,200
+pyodide,Pyodide,Language runtimes and WebAssembly,https://github.com/pyodide/pyodide,Python compiled to WebAssembly for browser and embedded execution.,2,1,2026-11-30,200
+pysandbox-pypy-sandbox,PySandbox/PyPy sandbox,Language runtimes and WebAssembly,https://github.com/pypy/pypy,PyPy interpreter sandboxing variants.,4,0,2026-11-30,200
+workerd,workerd,Language runtimes and WebAssembly,https://github.com/cloudflare/workerd,Cloudflare Workers runtime built around V8 isolates.,3,0,2026-11-30,200
+hyperlight-sandbox,Hyperlight sandbox,Language runtimes and WebAssembly,https://github.com/hyperlight-dev/hyperlight-sandbox,Hardware microVM embedding WASM/Python/JS.,2,0,2026-11-30,200
+appcontainer-lpac,AppContainer/LPAC,Windows isolation,https://learn.microsoft.com/windows/win32/secauthz/appcontainer-isolation,Windows token SID ACL capability boundary.,3,0,2026-11-30,200
+microsoft-mxc,Microsoft MXC,Windows isolation,https://github.com/microsoft/mxc,Windows AppContainer/process containers. Linux bubblewrap backend.,3,0,2026-11-30,200
+srt-codex-helper,Codex sandbox helper,Process sandbox tools,https://github.com/openai/codex,Bubblewrap/seccomp Linux. Windows token/AppContainer variants.,2,0,2026-11-30,200
+qwenpaw-sandbox,QwenPaw sandbox,Agent development tools,https://github.com/agentscope-ai/QwenPaw,Bwrap/Landlock/AppContainer/restricted tokens.,3,2,2026-11-30,200
+hcs-runhcs,HCS/runhcs,Windows isolation,https://github.com/microsoft/hcsshim,Windows process containers or Hyper-V utility VM.,0,0,2026-11-30,200
+hyper-v,Hyper-V,Windows isolation,https://learn.microsoft.com/windows-server/virtualization/hyper-v/,Hardware VM.,0,0,2026-11-30,200
+windows-sandbox,Windows Sandbox,Windows isolation,https://learn.microsoft.com/windows/security/application-security/application-isolation/windows-sandbox/,Hyper-V disposable Windows VM.,0,0,2026-11-30,200
+sandboxie-plus,Sandboxie Plus,Windows isolation,https://github.com/sandboxie-plus/Sandboxie,Windows kernel-driver interception and token restrictions.,0,0,2026-11-30,200
+bubblewrap,Bubblewrap,Linux isolation primitives,https://github.com/containers/bubblewrap,"Linux process sandbox using user, mount, PID and network namespaces.",2,0,2026-11-30,200
+bbag,bbag,Agent development tools,https://github.com/Bulkin/bbag,Bubblewrap namespaces.,1,0,2026-11-30,200
+eveland-bwrap,eveland bwrap,Agent development tools,https://github.com/evelandhq/sandbox-bwrap,Bubblewrap namespaces.,1,1,2026-11-30,200
+rankgnar-agent-sandbox,rankgnar agent-sandbox,Agent development tools,https://github.com/rankgnar/agent-sandbox,"Bubblewrap namespaces. Source returned HTTP 404 on November 30, 2026.",0,1,2026-11-30,404
+anthropic-sandbox-runtime,Anthropic sandbox-runtime,Process sandbox tools,https://github.com/anthropics/sandbox-runtime,Bubblewrap Linux. Seatbelt macOS.,3,0,2026-11-30,200
+amazing-sandbox,Amazing Sandbox,Process sandbox tools,https://github.com/ashishb/amazing-sandbox,Docker/bwrap/Seatbelt.,3,0,2026-11-30,200
+heimdall-sandbox,Heimdall sandbox,Process sandbox tools,https://github.com/casualjim/heimdall-sandbox,Bubblewrap plus Landlock Linux. Seatbelt macOS.,2,0,2026-11-30,200
+nixcage,nixcage,Agent development tools,https://github.com/hamidr/nixcage,Bubblewrap Linux. Seatbelt macOS.,5,0,2026-11-30,200
+island,island,Linux isolation primitives,https://github.com/landlock-lsm/island,Landlock.,2,0,2026-11-30,200
+nono,nono,Process sandbox tools,https://github.com/nolabs-ai/nono,Landlock Linux. Seatbelt macOS.,3,0,2026-11-30,200
+sacre-bleu,sacre bleu,Linux isolation primitives,https://github.com/hsaliak/sacre_bleu,Seccomp/Landlock.,1,0,2026-11-30,200
+sandlock-bkmashiro,Sandlock bkmashiro,Process sandbox tools,https://github.com/bkmashiro/Sandlock,Landlock/seccomp/user notification shared kernel.,2,0,2026-11-30,200
+sandlock-multikernel,Sandlock multikernel,Process sandbox tools,https://github.com/multikernel/sandlock,Landlock/seccomp/user notification shared kernel.,1,0,2026-11-30,200
+syd,Syd,Linux isolation primitives,https://git.sr.ht/~alip/syd,Seccomp user-notify and Landlock.,3,0,2026-11-30,200
+fence,Fence,Process sandbox tools,https://github.com/use-tusk/fence,Native OS process sandbox. implementation details need review.,4,1,2026-11-30,200
+greywall,Greywall,Process sandbox tools,https://github.com/greyhavenhq/greywall,Local process sandbox. implementation details need review.,3,2,2026-11-30,200
+nsjail,nsjail,Linux isolation primitives,https://github.com/google/nsjail,"Linux process isolation using namespaces, seccomp and cgroups.",4,0,2026-11-30,200
+firejail,Firejail,Linux isolation primitives,https://github.com/netblue30/firejail,Namespaces/seccomp/capabilities. shared kernel.,2,1,2026-11-30,200
+minijail,Minijail,Linux isolation primitives,https://github.com/google/minijail,Namespaces/seccomp/privilege separation.,4,0,2026-11-30,200
+sandbox2,Sandbox2,Linux isolation primitives,https://github.com/google/sandboxed-api,Seccomp namespaces broker.,4,0,2026-11-30,200
+cvpaul-sbox,cvpaul sbox,Linux isolation primitives,https://github.com/cvpaul/sbox,Linux sandbox. implementation details need review.,0,1,2026-11-30,200
+runbox,runbox,Linux isolation primitives,https://github.com/sahilb315/runbox,Linux namespace/container-like runner. implementation details need review.,3,1,2026-11-30,200
+isolate,Isolate,Linux isolation primitives,https://github.com/ioi/isolate,Linux namespaces/chroot/cgroups.,1,0,2026-11-30,200
+go-judge,go-judge,Process sandbox tools,https://github.com/criyle/go-judge,Linux namespaces/cgroups/seccomp.,1,0,2026-11-30,200
+proot,PRoot,Linux isolation primitives,https://github.com/proot-me/PRoot,Ptrace path virtualization.,1,1,2026-11-30,200
+lxc,LXC,Linux isolation primitives,https://github.com/lxc/lxc,Linux namespaces/cgroups.,3,0,2026-11-30,200
+systemd-run-nspawn,systemd-run/nspawn,Linux isolation primitives,https://github.com/systemd/systemd,Systemd namespaces/seccomp/cgroups/container.,3,1,2026-11-30,200
+dify-sandbox,Dify sandbox,Process sandbox tools,https://github.com/langgenius/dify-sandbox,Linux seccomp/process sandbox.,5,0,2026-11-30,200
+crun,crun,Container runtimes,https://github.com/containers/crun,Linux namespaces/seccomp/cgroups.,0,0,2026-11-30,200
+youki,youki,Container runtimes,https://github.com/youki-dev/youki,Linux namespaces/seccomp/cgroups.,0,0,2026-11-30,200
+runc,runc,Container runtimes,https://github.com/opencontainers/runc,OCI runtime built on Linux namespaces and resource controls.,0,0,2026-11-30,200
+sysbox,Sysbox,Container runtimes,https://github.com/nestybox/sysbox,Runc-derived user namespace system containers.,0,0,2026-11-30,200
+podman,Podman,Container runtimes,https://github.com/containers/podman,Container engine with rootless execution and virtual machines on desktop hosts.,2,0,2026-11-30,200
+faern-agent-sandbox,faern agent-sandbox,Agent development tools,https://github.com/faern/agent-sandbox,Rootless Podman keep-id.,4,0,2026-11-30,200
+thomaspeklak-agent-sandbox,thomaspeklak agent-sandbox,Agent development tools,https://github.com/thomaspeklak/agent-sandbox,Rootless Podman.,1,0,2026-11-30,200
+gbrindisi-agentbox,gbrindisi agentbox,Agent development tools,https://github.com/gbrindisi/agentbox,Container privilege dropping.,3,0,2026-11-30,200
+cage,cage,Agent development tools,https://github.com/pacificsky/cage,Docker.,1,0,2026-11-30,200
+cco,cco,Agent development tools,https://github.com/nikvdp/cco,Chosen local backend.,1,0,2026-11-30,200
+packnplay,packnplay,Agent development tools,https://github.com/obra/packnplay,Docker devcontainer.,2,0,2026-11-30,200
+yolobox,yolobox,Agent development tools,https://github.com/finbarr/yolobox,Docker container.,3,0,2026-11-30,200
+container-use,Container Use,Agent development tools,https://github.com/dagger/container-use,Dagger container backend.,3,0,2026-11-30,200
+sculptor,Sculptor,Agent development tools,https://github.com/imbue-ai/sculptor,Containers.,4,0,2026-11-30,200
+shai,shai,Agent development tools,https://github.com/colony-2/shai,Sandbox shell backend. implementation details need review.,4,0,2026-11-30,200
+agent-sandbox-nix,agent-sandbox nix,Agent development tools,https://github.com/archie-judd/agent-sandbox.nix,Nix local sandbox backend. implementation details need review.,3,0,2026-11-30,200
+deepseek-local-sandbox,DeepSeek local sandbox,Agent development tools,https://github.com/deepseek-ai/deepseek-harness,Bubblewrap/Landlock/Windows restricted child.,2,0,2026-11-30,200
+eordano-sandboxed-agents,eordano sandboxed agents,Agent development tools,https://github.com/eordano/sandboxed-agents,gVisor/bwrap/microvm.nix/Seatbelt.,2,0,2026-11-30,200
+open-interpreter,Open Interpreter,Agent development tools,https://github.com/openinterpreter/openinterpreter,Code execution through a backend selected by the CLI or host application.,2,0,2026-11-30,200
+coderunner,coderunner,Process sandbox tools,https://github.com/instavm/coderunner,Runtime. implementation details need review.,3,0,2026-11-30,200
+judge0-ce,Judge0 CE,Process sandbox tools,https://github.com/judge0/judge0,Code execution service using Isolate inside Docker.,3,0,2026-11-30,200
+piston,Piston,Process sandbox tools,https://github.com/engineer-man/piston,Code execution service using Isolate inside Docker.,3,0,2026-11-30,200
+swe-rex,SWE-ReX,Process sandbox tools,https://github.com/SWE-agent/SWE-ReX,Local/Docker/remote deployment.,3,0,2026-11-30,200
+swe-agent,SWE-agent,Agent development tools,https://github.com/SWE-agent/SWE-agent,Docker via environment harness.,2,0,2026-11-30,200
+openhands,OpenHands,Agent development tools,https://github.com/OpenHands/OpenHands,Docker/remote runtime sandbox.,2,0,2026-11-30,200
+mattolson-agent-sandbox,mattolson agent-sandbox,Agent development tools,https://github.com/mattolson/agent-sandbox,Docker plus proxy sidecar.,3,0,2026-11-30,200
+microbox,Microbox,Process sandbox tools,https://github.com/hqarroum/microbox,Ephemeral Linux sandbox backend. implementation details need review.,3,0,2026-11-30,200
+pent,Pent,Process sandbox tools,https://github.com/valentinradu/pent,Native OS process sandbox. implementation details need review.,2,0,2026-11-30,200
+agentscope-runtime,AgentScope Runtime,Execution services and orchestration,https://github.com/agentscope-ai/agentscope-runtime,Docker/Kubernetes/provider backends.,1,0,2026-11-30,200
+aio-sandbox,AIO Sandbox,Execution services and orchestration,https://github.com/agent-infra/sandbox,Docker container image. runtime supplied externally.,1,0,2026-11-30,200
+dormice,Dormice,Execution services and orchestration,https://github.com/BitMiracle-AI/Dormice,Docker plus gVisor.,2,0,2026-11-30,200
+boxed,boxed,Process sandbox tools,https://github.com/akshayaggarwal99/boxed,Docker/Firecracker/WASM listed in the research sources.,2,0,2026-11-30,200
+opensandbox,OpenSandbox,Execution services and orchestration,https://github.com/opensandbox-group/OpenSandbox,Sandbox execution service with a Docker profile in the research.,1,0,2026-11-30,200
+nvidia-openshell,NVIDIA OpenShell,Execution services and orchestration,https://github.com/NVIDIA/OpenShell,Policy supervisor and sandbox orchestration for Docker and Kubernetes.,1,0,2026-11-30,200
+ironclaw,IronClaw,Execution services and orchestration,https://github.com/IronSecCo/ironclaw,One-shot MCP execution with a gVisor profile in the research.,1,0,2026-11-30,200
+daytona-public-core,Daytona public core,Execution services and orchestration,https://github.com/daytonaio/daytona,Container execution in the historical public core reviewed for this study.,2,0,2026-11-30,200
+sig-agent-sandbox,SIG agent-sandbox,Execution services and orchestration,https://github.com/kubernetes-sigs/agent-sandbox,Kubernetes sandbox resources with runc and gVisor profiles in the research.,2,0,2026-11-30,200
+agent-sandbox-platform,Agent-Sandbox platform,Execution services and orchestration,https://github.com/agent-sandbox/agent-sandbox,Kubernetes sandbox platform with a configurable RuntimeClass.,2,1,2026-11-30,200
+openkruise-agents,OpenKruise Agents,Execution services and orchestration,https://github.com/openkruise/agents,Kubernetes RuntimeClass-dependent.,1,0,2026-11-30,200
+hullwork-sandbox,Hullwork sandbox,Execution services and orchestration,https://github.com/hullwork/sandbox,gVisor Kubernetes Pod.,0,0,2026-11-30,200
+sandbox0,Sandbox0,Execution services and orchestration,https://github.com/sandbox0-ai/sandbox0,Sandbox orchestration with a recorded Nomad and gVisor architecture.,5,0,2026-11-30,200
+beam-beta9,Beam Beta9,Execution services and orchestration,https://github.com/beam-cloud/beta9,"gVisor or runc container runtime. Source returned HTTP 404 on November 30, 2026.",3,0,2026-11-30,404
+aerolvm,AerolVM,Execution services and orchestration,https://github.com/aerol-ai/microvm,Containerd/gVisor/Firecracker/WASM/V8 listed in the research sources.,6,0,2026-11-30,200
+kilntainers,Kilntainers,Execution services and orchestration,https://github.com/Kiln-AI/Kilntainers,Docker/Podman/VM/WASM backend claims. implementation details need review.,5,2,2026-11-30,200
+incus,Incus,Execution services and orchestration,https://github.com/lxc/incus,LXC shared kernel or QEMU VM.,5,0,2026-11-30,200
+code-on-incus,Code on Incus,Agent development tools,https://github.com/mensfeld/code-on-incus,Incus containers/VM settings. implementation details need review.,3,0,2026-11-30,200
+vibebin,vibebin,Execution services and orchestration,https://github.com/jgbrwn/vibebin,Incus/LXC.,7,0,2026-11-30,200
+coder,Coder,macOS and desktop environments,https://github.com/coder/coder,Template-selected Docker/Kubernetes/VM.,1,0,2026-11-30,200
+libkrun,libkrun,Virtualization libraries and building blocks,https://github.com/libkrun/libkrun,Library for embedding KVM and Hypervisor.framework virtual machines.,2,0,2026-11-30,200
+libkrunfw,libkrunfw,Virtualization libraries and building blocks,https://github.com/libkrun/libkrunfw,"Guest kernel and firmware companion to libkrun. Source availability could not be confirmed on November 30, 2026.",0,0,2026-11-30,unverified
+krun,krun,Container runtimes,https://github.com/containers/crun/blob/main/krun.1.md,OCI runtime integration built on libkrun.,0,0,2026-11-30,200
+krunvm,krunvm,MicroVM tools,https://github.com/libkrun/krunvm,Libkrun/KVM or HVF.,1,0,2026-11-30,200
+microsandbox,microsandbox,MicroVM tools,https://github.com/superradcompany/microsandbox,Libkrun KVM.,4,0,2026-11-30,200
+smolvm-smol-machines,smolvm smol-machines,MicroVM tools,https://github.com/smol-machines/smolvm,Libkrun KVM.,3,0,2026-11-30,200
+celestoai-smolvm,CelestoAI SmolVM,MicroVM tools,https://github.com/CelestoAI/celesto,Firecracker/QEMU/libkrun listed in the research sources.,3,0,2026-11-30,200
+torkbot-sandbox,torkbot sandbox,MicroVM tools,https://github.com/torkbot/sandbox,Libkrun/KVM or HVF.,3,0,2026-11-30,200
+boxlite,BoxLite,MicroVM tools,https://github.com/boxlite-ai/boxlite,KVM microVM.,7,1,2026-11-30,200
+cleanroom-sporevm,Cleanroom SporeVM,MicroVM tools,https://github.com/buildkite/cleanroom,SporeVM KVM.,0,0,2026-11-30,200
+agent-vm-karuboniru,agent-vm karuboniru,MicroVM tools,https://github.com/karuboniru/agent-vm,Rootless libkrun KVM plus VMM confinement.,3,0,2026-11-30,200
+minimal,Minimal,Process sandbox tools,https://github.com/gominimal/minimal,Linux namespaces. macOS libkrun.,2,0,2026-11-30,200
+firecracker-raw,Firecracker raw,Virtualization libraries and building blocks,https://github.com/firecracker-microvm/firecracker,KVM virtual machine monitor for running microVM workloads.,2,1,2026-11-30,200
+firecracker-go-sdk,firecracker Go SDK,Virtualization libraries and building blocks,https://github.com/firecracker-microvm/firecracker-go-sdk,Firecracker client library.,2,0,2026-11-30,200
+python-firecracker,python-firecracker,Agent development tools,https://github.com/okeso/python-firecracker,HTTP service for running Python in a virtual machine.,6,0,2026-11-30,200
+ayush-sandbox,ayush sandbox,MicroVM tools,https://github.com/ayush6624/sandbox,Firecracker/KVM.,3,2,2026-11-30,200
+agentenv,AgentENV,MicroVM tools,https://github.com/kvcache-ai/AgentENV,Firecracker/KVM.,8,2,2026-11-30,200
+agentsafe,agentsafe,MicroVM tools,https://github.com/sarthak30/agentsafe,MicroVM backend. implementation details need review.,0,0,2026-11-30,200
+avkcode-firecracker-sandbox,avkcode firecracker-sandbox,MicroVM tools,https://github.com/avkcode/firecracker-sandbox,"Firecracker listed in the research sources. Source availability could not be confirmed on November 30, 2026.",2,0,2026-11-30,unverified
+hhtpcd-firecracker-sandbox,hhtpcd firecracker-sandbox,MicroVM tools,https://github.com/hhtpcd/firecracker-sandbox,Firecracker listed in the research sources.,2,0,2026-11-30,200
+nervos,nervos,MicroVM tools,https://github.com/ashishgituser/nervos,"Firecracker listed in the research sources. Source returned HTTP 404 on November 30, 2026.",4,0,2026-11-30,404
+crucible,Crucible,MicroVM tools,https://github.com/gnana997/crucible,Firecracker/KVM.,1,0,2026-11-30,200
+forkd,forkd,MicroVM tools,https://github.com/deeplethe/forkd,Firecracker/KVM.,3,0,2026-11-30,200
+flintlock,flintlock,MicroVM tools,https://github.com/liquidmetal-dev/flintlock,Firecracker/KVM lifecycle.,1,0,2026-11-30,200
+slok-sbx,slok sbx,MicroVM tools,https://github.com/slok/sbx,Firecracker/KVM.,0,0,2026-11-30,200
+workdir,Workdir,MicroVM tools,https://github.com/mv37-org/workdir,Firecracker execution with a jailer and a separate mock mode.,0,0,2026-11-30,200
+matchlock,Matchlock,MicroVM tools,https://github.com/jingkaihe/matchlock,Firecracker Linux. Apple VZ macOS.,2,0,2026-11-30,200
+pandastack,PandaStack,MicroVM tools,https://github.com/pandastack-io/pandastack-ai,Firecracker. local demo mode must. implementation details need review.,0,0,2026-11-30,200
+strangeclaw,strangeClaw,Agent development tools,https://github.com/itsthestranger/strangeClaw,Agent execution with a Firecracker mode.,0,0,2026-11-30,200
+mitos,Mitos,Execution services and orchestration,https://github.com/mitos-run/mitos,"Firecracker-based runtime studied through a local Go module profile. Source returned HTTP 404 on November 30, 2026.",0,0,2026-11-30,404
+arrakis,Arrakis,MicroVM tools,https://github.com/abshkbh/arrakis,Cloud Hypervisor/KVM.,3,0,2026-11-30,200
+cocoon-sandbox,Cocoon sandbox,MicroVM tools,https://github.com/cocoonstack/sandbox,Cloud Hypervisor/KVM.,3,0,2026-11-30,200
+aegisvm,AegisVM,MicroVM tools,https://github.com/xfeldman/aegisvm,Cloud Hypervisor Linux. libkrun macOS.,6,2,2026-11-30,200
+bunkervm,bunkervm,MicroVM tools,https://github.com/ashishgituser/bunkervm,Linux VM backend. implementation details need review.,2,0,2026-11-30,200
+k7,K7,MicroVM tools,https://github.com/katakate/k7,Virtual machine project whose backend needs further validation.,0,0,2026-11-30,200
+cubesandbox,CubeSandbox,MicroVM tools,https://github.com/TencentCloud/CubeSandbox,RustVMM/KVM guest kernel.,1,0,2026-11-30,200
+qemu,QEMU,Virtualization libraries and building blocks,https://github.com/qemu/qemu,KVM or TCG full system guest.,3,0,2026-11-30,200
+crosvm,crosvm,Virtualization libraries and building blocks,https://github.com/google/crosvm,KVM. per-device sandboxing.,2,0,2026-11-30,200
+cloud-hypervisor,Cloud Hypervisor,Virtualization libraries and building blocks,https://github.com/cloud-hypervisor/cloud-hypervisor,KVM guest kernel. seccomp/Landlock VMM confinement.,1,0,2026-11-30,200
+gondolin,Gondolin,MicroVM tools,https://github.com/earendil-works/gondolin,QEMU microVM.,2,0,2026-11-30,200
+kata-containers,Kata Containers,Container runtimes,https://github.com/kata-containers/kata-containers,"Container runtime using virtual machines, with QEMU measured in this study.",2,0,2026-11-30,200
+crun-vm,crun-vm,Container runtimes,https://github.com/containers/crun-vm,QEMU/KVM OCI VM.,0,3,2026-11-30,200
+firecracker-containerd,Firecracker containerd,Container runtimes,https://github.com/firecracker-microvm/firecracker-containerd,Firecracker/KVM via containerd.,2,0,2026-11-30,200
+netclode,Netclode,Agent development tools,https://github.com/angristan/netclode,Kata Cloud Hypervisor via k3s.,0,3,2026-11-30,200
+ignite,ignite,Historical projects,https://github.com/weaveworks/ignite,Firecracker/KVM via OCI.,1,1,2026-11-30,200
+clear-containers,Clear Containers,Historical projects,https://github.com/clearcontainers/runtime,Historical hypervisor OCI runtime.,0,2,2026-11-30,200
+runv,runV,Historical projects,https://github.com/hyperhq/runv,Historical hypervisor OCI runtime.,2,4,2026-11-30,200
+nabla-containers,Nabla Containers,Historical projects,https://github.com/nabla-containers/runnc,Unikernel OCI runtime.,2,0,2026-11-30,200
+unikraft-kraftkit,Unikraft KraftKit,Unikernels and confidential computing,https://github.com/unikraft/kraftkit,QEMU/Firecracker unikernel.,6,0,2026-11-30,200
+urunc,urunc,Unikernels and confidential computing,https://github.com/urunc-dev/urunc,OCI-to-unikernel VMM backends.,4,0,2026-11-30,200
+gramine,Gramine,Unikernels and confidential computing,https://github.com/gramineproject/gramine,SGX library OS or direct mode.,3,0,2026-11-30,200
+inclavare-containers,Inclavare Containers,Unikernels and confidential computing,https://github.com/inclavare-containers/inclavare-containers,SGX/enclave OCI runtime rune.,0,0,2026-11-30,200
+occlum,Occlum,Unikernels and confidential computing,https://github.com/occlum/occlum,Intel SGX library OS.,0,0,2026-11-30,200
+hyperlight,Hyperlight,Virtualization libraries and building blocks,https://github.com/hyperlight-dev/hyperlight,KVM/MSHV/WHP microVM library.,0,0,2026-11-30,200
+apple-container,Apple Container,macOS and desktop environments,https://github.com/apple/container,Apple VZ Linux VM per container.,0,0,2026-11-30,200
+apple-containerization,Apple Containerization,Virtualization libraries and building blocks,https://github.com/apple/containerization,Swift VZ library.,3,0,2026-11-30,200
+banksean-sand,banksean sand,macOS and desktop environments,https://github.com/banksean/sand,Apple Containerization.,0,0,2026-11-30,200
+onorbumbum-sand,onorbumbum sand,macOS and desktop environments,https://github.com/onorbumbum/sand,Apple VZ/Tart Linux or macOS VM.,0,0,2026-11-30,200
+tart,Tart,macOS and desktop environments,https://github.com/openai/tart,Apple VZ macOS/Linux VM.,0,0,2026-11-30,200
+shuru,Shuru,macOS and desktop environments,https://github.com/superhq-ai/shuru,Apple VZ. experimental Linux ARM64 KVM.,6,0,2026-11-30,200
+sbox,sbox,macOS and desktop environments,https://github.com/qweeze/sbox,MacOS Seatbelt.,0,0,2026-11-30,200
+tupper,Tupper,macOS and desktop environments,https://github.com/lightbearco/tupper,Apple Containers. experimental Firecracker.,3,0,2026-11-30,200
+utm,UTM,macOS and desktop environments,https://github.com/utmapp/UTM,QEMU or Apple VZ.,0,0,2026-11-30,200
+lima,Lima,Virtualization libraries and building blocks,https://github.com/lima-vm/lima,QEMU/VZ Linux VM.,2,0,2026-11-30,200
+devpod,DevPod,macOS and desktop environments,https://github.com/loft-sh/devpod,Provider Docker/SSH/Kubernetes.,2,0,2026-11-30,200
+docker-sandboxes,Docker Sandboxes,Execution services and orchestration,https://docs.docker.com/ai/sandboxes/,Docker-managed microVM backend version-dependent.,0,0,2026-11-30,200
+aws-agentcore-code-interpreter,AWS AgentCore Code Interpreter,Managed execution services,https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/code-interpreter-tool.html,AWS managed session sandbox.,0,0,2026-11-30,200
+blaxel,Blaxel,Managed execution services,https://docs.blaxel.ai/Sandboxes/Overview,Managed sandbox.,0,0,2026-11-30,200
+codesandbox-sdk,CodeSandbox SDK,Managed execution services,https://github.com/codesandbox/codesandbox-sdk,Managed VM environment.,0,0,2026-11-30,200
+deno-sandbox,Deno Sandbox,Managed execution services,https://docs.deno.com/sandbox/,Managed microVM.,0,0,2026-11-30,200
+fly-sprites,Fly Sprites,Managed execution services,https://docs.sprites.dev/,Managed Firecracker service.,0,0,2026-11-30,200
+hopx,Hopx,Managed execution services,https://hopx.ai/,Managed sandbox.,0,0,2026-11-30,200
+koyeb-sandboxes,Koyeb Sandboxes,Managed execution services,https://www.koyeb.com/docs/sandboxes,Managed sandbox.,0,0,2026-11-30,200
+modal,Modal,Managed execution services,https://modal.com/docs/guide/sandbox,Managed sandbox isolation.,0,0,2026-11-30,200
+northflank,Northflank,Managed execution services,https://northflank.com/product/sandboxes,Managed/BYOC sandbox platform.,0,0,2026-11-30,200
+runloop,Runloop,Managed execution services,https://www.runloop.ai/,Managed devboxes.,0,0,2026-11-30,200
+vercel-sandbox,Vercel Sandbox,Managed execution services,https://vercel.com/docs/vercel-sandbox,Managed Firecracker.,0,0,2026-11-30,200
+docker-model-runner-offload,Docker Model Runner/Offload,Managed execution services,https://docs.docker.com/offload/,Managed remote engine.,0,0,2026-11-30,200
+cloudflare-sandbox-sdk,Cloudflare Sandbox SDK,Managed execution services,https://github.com/cloudflare/sandbox-sdk,Cloudflare Containers. local Docker development.,5,0,2026-11-30,200
+sandy,Sandy,Managed execution services,https://github.com/Weftsh/sandy,Firecracker/KVM.,3,0,2026-11-30,200
+e2b-embed,E2B Embed,Execution services and orchestration,https://github.com/e2b-dev/runtime,Firecracker KVM.,2,0,2026-11-30,200
+agentfs,AgentFS,Virtualization libraries and building blocks,https://github.com/tursodatabase/agentfs,Filesystem layer for agent workloads.,3,0,2026-11-30,200
+substrate,Agent Substrate,Execution services and orchestration,https://github.com/agent-substrate/substrate,Execution platform with a recorded gVisor backend.,2,0,2026-11-30,200
+gvisor,gVisor,Container runtimes,https://github.com/google/gvisor,Userspace kernel for isolating container workloads.,0,0,2026-11-30,200
+isobox,isobox,Process sandbox tools,https://github.com/can1357/isobox,gVisor Linux. AppContainer Windows. Seatbelt macOS.,0,0,2026-11-30,200

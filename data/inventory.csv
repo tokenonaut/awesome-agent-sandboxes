@@ -1,0 +1,186 @@
+candidate,passing_records,failing_records
+QuickJS,2,0
+isolated-vm,4,0
+vm2,2,0
+bVisor,0,1
+Wasmtime,7,0
+Wasmer,8,0
+WasmEdge,7,0
+Extism,7,0
+Deno,2,0
+Node permission model,2,0
+Monty,5,0
+conch,1,1
+Pyodide,2,1
+PySandbox/PyPy sandbox,4,0
+workerd,3,0
+Hyperlight sandbox,2,0
+AppContainer/LPAC,3,0
+Microsoft MXC,3,0
+Codex sandbox helper,2,0
+QwenPaw sandbox,3,2
+HCS/runhcs,0,0
+Hyper-V,0,0
+Windows Sandbox,0,0
+Sandboxie Plus,0,0
+Bubblewrap,2,0
+bbag,1,0
+eveland bwrap,1,1
+rankgnar agent-sandbox,0,1
+Anthropic sandbox-runtime,3,0
+Amazing Sandbox,3,0
+Heimdall sandbox,2,0
+nixcage,5,0
+island,2,0
+nono,3,0
+sacre bleu,1,0
+Sandlock bkmashiro,2,0
+Sandlock multikernel,1,0
+Syd,3,0
+Fence,4,1
+Greywall,3,2
+nsjail,4,0
+Firejail,2,1
+Minijail,4,0
+Sandbox2,4,0
+cvpaul sbox,0,1
+runbox,3,1
+Isolate,1,0
+go-judge,1,0
+PRoot,1,1
+LXC,3,0
+systemd-run/nspawn,3,1
+Dify sandbox,5,0
+crun,0,0
+youki,0,0
+runc,0,0
+Sysbox,0,0
+Podman,2,0
+faern agent-sandbox,4,0
+thomaspeklak agent-sandbox,1,0
+gbrindisi agentbox,3,0
+cage,1,0
+cco,1,0
+packnplay,2,0
+yolobox,3,0
+Container Use,3,0
+Sculptor,4,0
+shai,4,0
+agent-sandbox nix,3,0
+DeepSeek local sandbox,2,0
+eordano sandboxed agents,2,0
+Open Interpreter,2,0
+coderunner,3,0
+Judge0 CE,3,0
+Piston,3,0
+SWE-ReX,3,0
+SWE-agent,2,0
+OpenHands,2,0
+mattolson agent-sandbox,3,0
+Microbox,3,0
+Pent,2,0
+AgentScope Runtime,1,0
+AIO Sandbox,1,0
+Dormice,2,0
+boxed,2,0
+OpenSandbox,1,0
+NVIDIA OpenShell,1,0
+IronClaw,1,0
+Daytona public core,2,0
+SIG agent-sandbox,2,0
+Agent-Sandbox platform,2,1
+OpenKruise Agents,1,0
+Hullwork sandbox,0,0
+Sandbox0,5,0
+Beam Beta9,3,0
+AerolVM,6,0
+Kilntainers,5,2
+Incus,5,0
+Code on Incus,3,0
+vibebin,7,0
+Coder,1,0
+libkrun,2,0
+libkrunfw,0,0
+krun,0,0
+krunvm,1,0
+microsandbox,4,0
+smolvm smol-machines,3,0
+CelestoAI SmolVM,3,0
+torkbot sandbox,3,0
+BoxLite,7,1
+Cleanroom SporeVM,0,0
+agent-vm karuboniru,3,0
+Minimal,2,0
+Firecracker raw,2,1
+firecracker Go SDK,2,0
+python-firecracker,6,0
+ayush sandbox,3,2
+AgentENV,8,2
+agentsafe,0,0
+avkcode firecracker-sandbox,2,0
+hhtpcd firecracker-sandbox,2,0
+nervos,4,0
+Crucible,1,0
+forkd,3,0
+flintlock,1,0
+slok sbx,0,0
+Workdir,0,0
+Matchlock,2,0
+PandaStack,0,0
+strangeClaw,0,0
+Mitos,0,0
+Arrakis,3,0
+Cocoon sandbox,3,0
+AegisVM,6,2
+bunkervm,2,0
+K7,0,0
+CubeSandbox,1,0
+QEMU,3,0
+crosvm,2,0
+Cloud Hypervisor,1,0
+Gondolin,2,0
+Kata Containers,2,0
+crun-vm,0,3
+Firecracker containerd,2,0
+Netclode,0,3
+ignite,1,1
+Clear Containers,0,2
+runV,2,4
+Nabla Containers,2,0
+Unikraft KraftKit,6,0
+urunc,4,0
+Gramine,3,0
+Inclavare Containers,0,0
+Occlum,0,0
+Hyperlight,0,0
+Apple Container,0,0
+Apple Containerization,3,0
+banksean sand,0,0
+onorbumbum sand,0,0
+Tart,0,0
+Shuru,6,0
+sbox,0,0
+Tupper,3,0
+UTM,0,0
+Lima,2,0
+DevPod,2,0
+Docker Sandboxes,0,0
+AWS AgentCore Code Interpreter,0,0
+Blaxel,0,0
+CodeSandbox SDK,0,0
+Deno Sandbox,0,0
+Fly Sprites,0,0
+Hopx,0,0
+Koyeb Sandboxes,0,0
+Modal,0,0
+Northflank,0,0
+Runloop,0,0
+Vercel Sandbox,0,0
+Docker Model Runner/Offload,0,0
+Cloudflare Sandbox SDK,5,0
+Sandy,3,0
+E2B Embed,2,0
+AgentFS,3,0
+substrate,2,0
+gVisor,0,0
+isobox,0,0

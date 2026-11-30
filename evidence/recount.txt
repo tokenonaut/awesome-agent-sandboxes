@@ -1,0 +1,15 @@
+Inventory: 185 candidates, 142 observed, 136 with a pass, 6 failure only, 43 without a runtime record.
+gvisor (n=50), cumulative p95:
+  create_ms: 248 ms
+  exec_ready_ms: 276 ms
+  first_code_run_ms: 387 ms
+kata (n=50), cumulative p95:
+  create_ms: 6,936 ms
+  exec_ready_ms: 6,984 ms
+  first_code_run_ms: 7,159 ms
+Judge0: serial n=50, p95 1.075 s. Burst n=5, submission spread 0.350 ms, last verdict 2.113 s, 4 tasks overlapped for 295 ms.
+Rollback after_workload: target=changed, added=changed, outside=outside.
+Rollback after_preview: target=changed, added=changed, outside=outside.
+Rollback after_restore: target=baseline, added=absent, outside=outside.
+CLI serial50 (n=50): median ready 30.6 ms, median completion 34.8 ms, hold in seconds [0.0].
+CLI concurrent5 (n=5): median ready 42.6 ms, median completion 448.1 ms, hold in seconds [0.4].

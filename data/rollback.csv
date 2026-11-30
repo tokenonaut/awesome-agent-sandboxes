@@ -1,0 +1,4 @@
+stage,target,added,outside
+after_workload,changed,changed,outside
+after_preview,changed,changed,outside
+after_restore,baseline,absent,outside
