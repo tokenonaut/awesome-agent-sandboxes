@@ -10,7 +10,11 @@ I follow the work an agent needs to finish, from running a command to recovering
 
 Catalog inclusion does not certify security. Historical measurements describe specific recorded profiles.
 
-The catalog covers all 185 solutions in the November 29 Sandbox Atlas. Open **Atlas test results** on any card for its workload, recorded measurements and the reason a run stopped. The atlas has runtime observations for 142 candidates. [Atlas outcomes and data](docs/atlas-coverage.md)
+The catalog covers all 185 solutions in the November 29 Sandbox Atlas. Search by project, category or workload. Select **Compare** on up to three cards to see their documented requirements and atlas results side by side. The atlas has runtime observations for 142 candidates. [Atlas outcomes and data](docs/atlas-coverage.md)
+
+![Atlas outcomes for 185 candidates: 125 scoped runtime passes, 20 host blocks, 17 scoped runtime failures, 10 source reviews, 7 unattempted, 4 component-only and 2 setup failures.](assets/atlas-outcomes.png)
+
+[Browse by atlas outcome](https://tokenonaut.com/awesome-agent-sandboxes/#catalog) · [Download the outcome counts by candidate](data/atlas-coverage.csv)
 
 ## Evidence you can inspect
 
@@ -28,9 +32,11 @@ The other research extracts have varying levels of provenance. [The evidence reg
 | [File rollback is only one part of agent recovery](articles/04-rollback.md) | Which state must be checked after recovery |
 | [A field named create_ms can include the whole job](articles/05-readiness.md) | How to distinguish readiness from completion |
 
-## One result, with its conditions
+## How long until the first Python result?
 
-![Historical Docker timing data. Three cumulative p95 endpoints, 50 trials per runtime. Images local; OS page cache retained.](assets/startup.png)
+![Cumulative p95 from create to verified Python output, 50 fresh instances per profile. Local Docker 354 ms, Kubernetes agent-sandbox 1,701 ms and Docker with Kata 7,159 ms on one Ryzen 7 9800X3D WSL2 host.](assets/workstation-python-p95.png)
+
+The clock starts before creation and stops after the Python process returns its first verified output. All ten profiles used local images or root filesystems. IronClaw timed a full tool call including teardown and has its own table in the report. [Trial rows and conditions](community/ryzen-9800x3d-wsl2/README.md) · [Render the two figures](tools/plot_readme.py)
 
 In the exported WSL2 series, p95 time to a completed echo is 276 ms for Docker + gVisor and 6,984 ms for Docker + Kata. These are two historical profiles with incomplete version metadata. [Conditions and limitations](articles/02-startup.md) · [100 trial rows](data/startup.csv)
 
