@@ -1,5 +1,7 @@
 # Agent fan-out latency: measure the last result
 
+[All Studies](../ARTICLES.md) · [Previous Study](02-startup.md) · [Next Study](04-rollback.md) · [Choose a Sandbox](../docs/choosing.md)
+
 **Tokenonaut Research · 30 November 2026 · Historical data review**
 
 When an agent needs five tool results, its next step waits for the last one. Measure the whole group from first submission to final observed result.
@@ -50,7 +52,7 @@ The next run should capture the worker configuration, CPU model, Judge0 version,
 
 ## Evidence boundary
 
-We recalculated the metrics from [55 timing rows](../data/judge0.csv). The dated source description refers to a 28 November 2026 run. The original driver and raw stdout were not available for this edition.
+This edition recalculates the metrics from [55 timing rows](../data/judge0.csv). The dated source description refers to a 28 November 2026 run. The original driver and raw stdout were not available for this edition.
 
 This supports a measurement lesson and a description of one saved burst. It does not establish Judge0's maximum concurrency or production capacity.
 

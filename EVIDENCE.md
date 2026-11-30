@@ -6,6 +6,8 @@ Edition: 2026-11-30. Scope: reanalysis of supplied exports.
 
 The five CSV datasets are byte-identical in the supplied research and catalog archives. The recount script reproduces the reported aggregate numbers. No live runtime experiment was performed during this editorial review.
 
+The catalog in `data/resources.csv` is maintained separately from the five archived datasets. The catalog hash tracks the current editable file. The five archived dataset hashes retain their original values.
+
 Evidence classes used here:
 
 | Class | Meaning in this edition |

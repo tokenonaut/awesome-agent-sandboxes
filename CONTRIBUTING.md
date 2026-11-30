@@ -6,15 +6,15 @@ A correction, a missing resource or a different result on your machine can make 
 
 | Contribution | What helps the reviewer |
 |---|---|
-| [Fix an entry](.github/ISSUE_TEMPLATE/correction.md) | The location, proposed correction and primary source |
-| [Suggest a resource](.github/ISSUE_TEMPLATE/resource.md) | Official URL, its purpose and a fitting category |
-| [Share an experiment](.github/ISSUE_TEMPLATE/experiment.md) | Workload, environment, command, results and failures |
+| [Report a correction](https://github.com/tokenonaut/awesome-agent-sandboxes/issues/new?template=correction.md) | The location, proposed correction and primary source |
+| [Suggest a resource](https://github.com/tokenonaut/awesome-agent-sandboxes/issues/new?template=resource.md) | Official URL, its purpose and a fitting category |
+| [Share an experiment](https://github.com/tokenonaut/awesome-agent-sandboxes/issues/new?template=experiment.md) | Workload, environment, command, results and failures |
 
 Include any affiliation with the project being described. Discuss the observation and test conditions respectfully. If an experiment differs from an earlier result, record both environments so readers can investigate.
 
 ## Update the catalog
 
-Edit `data/resources.csv`, then regenerate the directory.
+Edit `data/resources.csv`, then regenerate both catalogs. Reviewed selection metadata is optional. See the [schema and evidence rules](docs/catalog-data.md).
 
 ```sh
 python tools/build_catalog.py
@@ -45,13 +45,14 @@ Tell us how you want to be credited in an experiment report. Git records attribu
 
 ## Local checks
 
-Python 3.9 or later is sufficient for catalog validation, recounting and runner tests.
+Python 3.11 or later is sufficient for catalog validation, recounting and runner tests.
 
 ```sh
 python tools/build_catalog.py --check
 python tools/check_catalog.py
 python tools/recount.py
 python -m unittest discover -s tests
+node --test tests/test_catalog_filters.cjs
 ```
 
 The runner tests simulate Docker responses. To redraw the startup figure, install `matplotlib` and run `python tools/plot_startup.py`.

@@ -1,5 +1,7 @@
 # A field named create_ms can include the whole job
 
+[All Studies](../ARTICLES.md) · [Previous Study](04-rollback.md) · [Choose a Sandbox](../docs/choosing.md)
+
 **Tokenonaut Research · 30 November 2026 · Historical data review**
 
 Define a startup metric by its clock boundaries before putting it on a chart. A field name can hide useful work, waiting time and process shutdown.
@@ -47,7 +49,7 @@ For the next comparison, keep the hold identical in both cohorts and repeat the 
 
 ## Evidence boundary
 
-We recalculated the medians from 55 exported rows. The original source record is dated 28 November 2026, according to the archived methodology.
+This edition recalculates the medians from 55 exported rows. The original source record is dated 28 November 2026, according to the archived methodology.
 
 The upstream [OpenInterpreter repository](https://github.com/openinterpreter/openinterpreter) is a project reference. This export does not pin the measured binary to an upstream commit. The numbers apply only to the archived CLI profile.
 

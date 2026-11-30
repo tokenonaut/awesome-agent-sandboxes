@@ -4,14 +4,16 @@ This guide uses historical profiles with incomplete provenance. The numbers were
 
 Start with the operation your agent needs to perform. Record the host OS, access to virtualization, language, expected concurrency and state that must survive an interruption. These questions narrow the catalog before you install anything.
 
-| Your workload | Resources to investigate | First check |
+| Your workload | Candidates and setup | First check |
 |---|---|---|
-| Run commands in a Linux container | [gVisor](https://github.com/gvisor/gvisor), [Kata](https://github.com/kata-containers/kata-containers) | Does the configured runtime run your image and required system calls? |
-| Execute submitted code through an API | [Judge0](https://github.com/judge0/judge0), [Piston](https://github.com/engineer-man/piston) | Submit the language, dependencies and burst size your application needs. |
-| Let an agent edit local files | [nono](https://github.com/nolabs-ai/nono), [Bubblewrap](https://github.com/containers/bubblewrap) | Enumerate writable paths and inspect what happens after interruption. |
-| Provision environments through Kubernetes | [SIG agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox), [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | Identify the actual runtime behind the API and measure the first command. |
-| Embed an extension inside an application | [Wasmtime](https://github.com/bytecodealliance/wasmtime), [Extism](https://github.com/extism/extism) | List the host capabilities that the extension needs. |
+| Run commands in a Linux container | [gVisor](../CATALOG.md#resource-gvisor), [Kata](../CATALOG.md#resource-kata-containers) | Does the configured runtime run your image and required system calls? |
+| Execute submitted code through an API | [Judge0](../CATALOG.md#resource-judge0-ce), [Piston](../CATALOG.md#resource-piston) | Submit the language, dependencies and burst size your application needs. |
+| Let an agent edit local files | [nono](../CATALOG.md#resource-nono), [Bubblewrap](../CATALOG.md#resource-bubblewrap) | Enumerate writable paths and inspect what happens after interruption. |
+| Provision environments through Kubernetes | [SIG agent-sandbox](../CATALOG.md#resource-sig-agent-sandbox), [OpenSandbox](../CATALOG.md#resource-opensandbox) | Identify the actual runtime behind the API and measure the first command. |
+| Embed an extension inside an application | [Wasmtime](../CATALOG.md#resource-wasmtime), [Extism](../CATALOG.md#resource-extism) | List the host capabilities that the extension needs. |
 | Use a managed service | [Managed execution catalog](../CATALOG.md#managed-execution-services) | Check region, lifetime, persistence and billing for your workload. |
+
+Open a candidate entry to see documented requirements, source links, and official setup. For an interactive comparison, use [Browse the Catalog](https://tokenonaut.com/awesome-agent-sandboxes/#catalog).
 
 The following profiles document the scope described by the archived experiment notes. Each exposes a different decision you can test.
 
@@ -40,4 +42,4 @@ Copy these fields into an issue or your own decision record.
 - State that must survive interruption
 - Evidence URL, reproduction command and open questions
 
-Use [the experiment report](../.github/ISSUE_TEMPLATE/experiment.md) to contribute a result, including a failure or a different outcome.
+Use [Share an experiment](https://github.com/tokenonaut/awesome-agent-sandboxes/issues/new?template=experiment.md) to contribute a result, including a failure or a different outcome.

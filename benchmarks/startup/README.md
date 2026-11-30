@@ -4,7 +4,7 @@ Run this protocol when you want to compare two installed Docker runtimes on the 
 
 ## Prepare
 
-Use Python 3.9 or later, the Docker CLI, and a daemon configured with the runtime you want to test. For the Kata KVM profile, the host needs working hardware virtualization. The daemon may be inside WSL2. Record where the daemon runs if the client connects remotely.
+Use Python 3.11 or later, the Docker CLI, and a daemon configured with the runtime you want to test. For the Kata KVM profile, the host needs working hardware virtualization. The daemon may be inside WSL2. Record where the daemon runs if the client connects remotely.
 
 Choose an already-local Linux image containing `python3` and `/bin/echo`. Use the same image and daemon for both series. Check the runtime names and image ID.
 
@@ -34,4 +34,4 @@ The first JSON line records the environment and protocol. Trial rows contain `su
 
 The runner uses a Python sleep process to keep the container alive and explicitly disables swap. The October historical dataset used its original driver and configuration. Treat new runs as a separately identified series. This version has automated tests with a simulated Docker command interface. A fresh gVisor/Kata hardware comparison is still needed.
 
-Report your environment, command and JSONL through the [experiment template](../../.github/ISSUE_TEMPLATE/experiment.md). See the [original article](../../articles/02-startup.md) for interpretation of the three clocks and the [Docker run reference](https://docs.docker.com/reference/cli/docker/container/run/) for runtime and resource options.
+Report your environment, command and JSONL through the [Share an experiment](https://github.com/tokenonaut/awesome-agent-sandboxes/issues/new?template=experiment.md). See the [original article](../../articles/02-startup.md) for interpretation of the three clocks and the [Docker run reference](https://docs.docker.com/reference/cli/docker/container/run/) for runtime and resource options.

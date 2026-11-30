@@ -59,3 +59,16 @@
 !/pages/index.html
 !/pages/overview.css
 !/.github/workflows/pages.yml
+!/data/resource-metadata.json
+!/pages/catalog.js
+!/pages/catalog.json
+!/pages/astronaut.webp
+!/docs/catalog-data.md
+!/tools/catalog_data.py
+!/tools/build_pages.py
+!/tests/test_catalog.py
+!/tests/test_catalog_filters.cjs
+!/pages/Inter-Variable.ttf
+!/pages/IBMPlexMono-Regular.ttf
+!/pages/Inter-OFL.txt
+!/pages/IBMPlexMono-OFL.txt

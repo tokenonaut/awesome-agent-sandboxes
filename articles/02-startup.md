@@ -1,5 +1,7 @@
 # Sandbox startup latency: stop the clock at the result your agent needs
 
+[All Studies](../ARTICLES.md) · [Previous Study](01-inventory.md) · [Next Study](03-fanout.md) · [Choose a Sandbox](../docs/choosing.md)
+
 **Tokenonaut Research · 30 November 2026 · Historical data review**
 
 A sandbox can finish creation before it returns a useful result. Put the caller-visible event in your latency budget.
