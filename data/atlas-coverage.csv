@@ -1,0 +1,186 @@
+id,atlas_name,execution_status,test_records,component_records,passing_records,failing_records
+aegisvm,AegisVM,executed_bounded_pass,15,0,6,2
+aerolvm,AerolVM,executed_bounded_pass,7,0,6,0
+agent-sandbox-nix,agent-sandbox nix,executed_bounded_pass,5,0,3,0
+agent-sandbox-platform,Agent-Sandbox platform,executed_bounded_failure,4,0,2,1
+agent-vm-karuboniru,agent-vm karuboniru,executed_bounded_pass,8,0,3,0
+agentenv,AgentENV,executed_bounded_pass,20,0,8,2
+agentfs,AgentFS,executed_bounded_pass,8,1,3,0
+agentsafe,agentsafe,component_only,2,1,0,0
+agentscope-runtime,AgentScope Runtime,executed_bounded_pass,2,1,1,0
+aio-sandbox,AIO Sandbox,executed_bounded_pass,4,0,1,0
+amazing-sandbox,Amazing Sandbox,executed_bounded_pass,4,0,3,0
+anthropic-sandbox-runtime,Anthropic sandbox-runtime,executed_bounded_pass,3,0,3,0
+appcontainer-lpac,AppContainer/LPAC,executed_bounded_pass,3,0,3,0
+apple-container,Apple Container,blocked_current_pc_capability,1,0,0,0
+apple-containerization,Apple Containerization,executed_bounded_pass,9,0,3,0
+arrakis,Arrakis,executed_bounded_pass,6,0,3,0
+avkcode-firecracker-sandbox,avkcode firecracker-sandbox,executed_bounded_pass,7,0,2,0
+aws-agentcore-code-interpreter,AWS AgentCore Code Interpreter,blocked_current_pc_capability,2,0,0,0
+ayush-sandbox,ayush sandbox,executed_bounded_failure,8,0,3,2
+banksean-sand,banksean sand,blocked_current_pc_capability,1,0,0,0
+bbag,bbag,executed_bounded_failure,1,0,1,0
+beam-beta9,Beam Beta9,executed_bounded_pass,32,0,3,0
+blaxel,Blaxel,blocked_current_pc_capability,1,0,0,0
+boxed,boxed,executed_bounded_pass,3,0,2,0
+boxlite,BoxLite,executed_bounded_failure,8,0,7,1
+bubblewrap,Bubblewrap,executed_bounded_pass,2,0,2,0
+bunkervm,bunkervm,executed_bounded_pass,3,0,2,0
+bvisor,bVisor,executed_bounded_failure,3,0,0,1
+cage,cage,executed_bounded_pass,1,0,1,0
+cco,cco,executed_bounded_pass,2,0,1,0
+celestoai-smolvm,CelestoAI SmolVM,executed_bounded_pass,6,0,3,0
+cleanroom-sporevm,Cleanroom SporeVM,setup_failure,1,0,0,0
+clear-containers,Clear Containers,executed_bounded_failure,9,0,0,2
+cloud-hypervisor,Cloud Hypervisor,executed_bounded_pass,4,0,1,0
+cloudflare-sandbox-sdk,Cloudflare Sandbox SDK,executed_bounded_pass,7,0,5,0
+cocoon-sandbox,Cocoon sandbox,executed_bounded_pass,7,0,3,0
+code-on-incus,Code on Incus,executed_bounded_pass,10,0,3,0
+coder,Coder,executed_bounded_pass,2,0,1,0
+coderunner,coderunner,executed_bounded_pass,6,0,3,0
+codesandbox-sdk,CodeSandbox SDK,blocked_current_pc_capability,1,0,0,0
+conch,conch,executed_bounded_failure,4,0,1,1
+container-use,Container Use,executed_bounded_pass,5,0,3,0
+crosvm,crosvm,executed_bounded_pass,5,0,2,0
+crucible,Crucible,executed_bounded_pass,1,0,1,0
+crun,crun,not_attempted,0,0,0,0
+crun-vm,crun-vm,executed_bounded_failure,18,1,0,3
+cubesandbox,CubeSandbox,executed_bounded_pass,9,0,1,0
+cvpaul-sbox,cvpaul sbox,executed_bounded_failure,2,0,0,1
+daytona-public-core,Daytona public core,executed_bounded_pass,13,0,2,0
+deepseek-local-sandbox,DeepSeek local sandbox,executed_bounded_pass,4,1,2,0
+deno,Deno,executed_bounded_pass,2,0,2,0
+deno-sandbox,Deno Sandbox,blocked_current_pc_capability,1,0,0,0
+devpod,DevPod,executed_bounded_pass,3,0,2,0
+dify-sandbox,Dify sandbox,executed_bounded_pass,9,0,5,0
+docker-model-runner-offload,Docker Model Runner/Offload,blocked_current_pc_capability,1,0,0,0
+docker-sandboxes,Docker Sandboxes,blocked_current_pc_capability,2,0,0,0
+dormice,Dormice,executed_bounded_pass,7,0,2,0
+e2b-embed,E2B Embed,executed_bounded_pass,15,0,2,0
+eordano-sandboxed-agents,eordano sandboxed agents,executed_bounded_pass,2,0,2,0
+eveland-bwrap,eveland bwrap,executed_bounded_failure,2,0,1,1
+extism,Extism,executed_bounded_pass,8,0,7,0
+faern-agent-sandbox,faern agent-sandbox,executed_bounded_pass,4,0,4,0
+fence,Fence,executed_bounded_pass,5,0,4,1
+firecracker-containerd,Firecracker containerd,executed_bounded_pass,7,0,2,0
+firecracker-go-sdk,firecracker Go SDK,executed_bounded_pass,6,0,2,0
+firecracker-raw,Firecracker raw,executed_bounded_pass,4,0,2,1
+firejail,Firejail,executed_bounded_pass,3,0,2,1
+flintlock,flintlock,executed_bounded_pass,3,0,1,0
+fly-sprites,Fly Sprites,blocked_current_pc_capability,2,0,0,0
+forkd,forkd,executed_bounded_pass,3,0,3,0
+gbrindisi-agentbox,gbrindisi agentbox,executed_bounded_pass,7,0,3,0
+go-judge,go-judge,executed_bounded_pass,3,0,1,0
+gondolin,Gondolin,executed_bounded_pass,5,0,2,0
+gramine,Gramine,executed_bounded_pass,14,1,3,0
+greywall,Greywall,executed_bounded_failure,5,0,3,2
+gvisor,gVisor,source_review_only,3,0,0,0
+hcs-runhcs,HCS/runhcs,blocked_current_pc_capability,2,0,0,0
+heimdall-sandbox,Heimdall sandbox,executed_bounded_pass,3,0,2,0
+hhtpcd-firecracker-sandbox,hhtpcd firecracker-sandbox,executed_bounded_pass,10,0,2,0
+hopx,Hopx,blocked_current_pc_capability,2,0,0,0
+hullwork-sandbox,Hullwork sandbox,setup_failure,9,1,0,0
+hyper-v,Hyper-V,blocked_current_pc_capability,3,0,0,0
+hyperlight,Hyperlight,component_only,7,5,0,0
+hyperlight-sandbox,Hyperlight sandbox,executed_bounded_pass,3,0,2,0
+ignite,ignite,executed_bounded_pass,9,0,1,1
+inclavare-containers,Inclavare Containers,source_review_only,0,0,0,0
+incus,Incus,executed_bounded_pass,9,0,5,0
+ironclaw,IronClaw,executed_bounded_pass,2,0,1,0
+island,island,executed_bounded_pass,3,0,2,0
+isobox,isobox,source_review_only,3,0,0,0
+isolate,Isolate,executed_bounded_pass,2,0,1,0
+isolated-vm,isolated-vm,executed_bounded_pass,5,0,4,0
+judge0-ce,Judge0 CE,executed_bounded_pass,9,0,3,0
+k7,K7,component_only,20,3,0,0
+kata-containers,Kata Containers,executed_bounded_pass,5,0,2,0
+kilntainers,Kilntainers,executed_bounded_failure,7,0,5,2
+koyeb-sandboxes,Koyeb Sandboxes,blocked_current_pc_capability,2,0,0,0
+krun,krun,not_attempted,1,0,0,0
+krunvm,krunvm,executed_bounded_pass,2,0,1,0
+libkrun,libkrun,executed_bounded_pass,3,0,2,0
+libkrunfw,libkrunfw,component_only,3,2,0,0
+lima,Lima,executed_bounded_pass,4,0,2,0
+lxc,LXC,executed_bounded_pass,3,0,3,0
+matchlock,Matchlock,executed_bounded_pass,2,0,2,0
+mattolson-agent-sandbox,mattolson agent-sandbox,executed_bounded_pass,4,0,3,0
+microbox,Microbox,executed_bounded_pass,3,0,3,0
+microsandbox,microsandbox,executed_bounded_pass,7,0,4,0
+microsoft-mxc,Microsoft MXC,executed_bounded_pass,5,0,3,0
+minijail,Minijail,executed_bounded_pass,5,0,4,0
+minimal,Minimal,executed_bounded_pass,13,0,2,0
+mitos,Mitos,source_review_only,1,0,0,0
+modal,Modal,blocked_current_pc_capability,2,0,0,0
+monty,Monty,executed_bounded_pass,6,0,5,0
+nabla-containers,Nabla Containers,executed_bounded_pass,8,0,2,0
+nervos,nervos,executed_bounded_pass,7,0,4,0
+netclode,Netclode,executed_bounded_failure,21,4,0,3
+nixcage,nixcage,executed_bounded_pass,9,0,5,0
+node-permission-model,Node permission model,executed_bounded_pass,3,0,2,0
+nono,nono,executed_bounded_pass,3,0,3,0
+northflank,Northflank,source_review_only,0,0,0,0
+nsjail,nsjail,executed_bounded_pass,4,0,4,0
+nvidia-openshell,NVIDIA OpenShell,executed_bounded_pass,2,0,1,0
+occlum,Occlum,source_review_only,0,0,0,0
+onorbumbum-sand,onorbumbum sand,blocked_current_pc_capability,1,0,0,0
+open-interpreter,Open Interpreter,executed_bounded_pass,2,0,2,0
+openhands,OpenHands,executed_bounded_pass,6,2,2,0
+openkruise-agents,OpenKruise Agents,executed_bounded_pass,2,0,1,0
+opensandbox,OpenSandbox,executed_bounded_pass,2,1,1,0
+packnplay,packnplay,executed_bounded_pass,2,0,2,0
+pandastack,PandaStack,source_review_only,1,0,0,0
+pent,Pent,executed_bounded_pass,2,0,2,0
+piston,Piston,executed_bounded_pass,7,0,3,0
+podman,Podman,executed_bounded_pass,2,0,2,0
+proot,PRoot,executed_bounded_pass,2,0,1,1
+pyodide,Pyodide,executed_bounded_failure,3,0,2,1
+pysandbox-pypy-sandbox,PySandbox/PyPy sandbox,executed_bounded_pass,10,2,4,0
+python-firecracker,python-firecracker,executed_bounded_pass,9,0,6,0
+qemu,QEMU,executed_bounded_pass,8,0,3,0
+quickjs,QuickJS,executed_bounded_pass,3,0,2,0
+qwenpaw-sandbox,QwenPaw sandbox,executed_bounded_failure,5,0,3,2
+rankgnar-agent-sandbox,rankgnar agent-sandbox,executed_bounded_failure,1,0,0,1
+runbox,runbox,executed_bounded_pass,7,0,3,1
+runc,runc,not_attempted,0,0,0,0
+runloop,Runloop,source_review_only,1,0,0,0
+runv,runV,executed_bounded_pass,11,1,2,4
+sacre-bleu,sacre bleu,executed_bounded_pass,2,0,1,0
+sandbox0,Sandbox0,executed_bounded_pass,24,1,5,0
+sandbox2,Sandbox2,executed_bounded_pass,4,0,4,0
+sandboxie-plus,Sandboxie Plus,blocked_current_pc_capability,2,0,0,0
+sandlock-bkmashiro,Sandlock bkmashiro,executed_bounded_pass,3,0,2,0
+sandlock-multikernel,Sandlock multikernel,executed_bounded_pass,3,0,1,0
+sandy,Sandy,executed_bounded_pass,7,1,3,0
+sbox,sbox,blocked_current_pc_capability,2,0,0,0
+sculptor,Sculptor,executed_bounded_pass,4,0,4,0
+shai,shai,executed_bounded_pass,9,0,4,0
+shuru,Shuru,executed_bounded_pass,10,0,6,0
+sig-agent-sandbox,SIG agent-sandbox,executed_bounded_pass,6,0,2,0
+slok-sbx,slok sbx,not_attempted,0,0,0,0
+smolvm-smol-machines,smolvm smol-machines,executed_bounded_pass,3,0,3,0
+srt-codex-helper,Codex sandbox helper,executed_bounded_pass,3,0,2,0
+strangeclaw,strangeClaw,source_review_only,1,0,0,0
+substrate,substrate,executed_bounded_pass,26,2,2,0
+swe-agent,SWE-agent,executed_bounded_pass,8,3,2,0
+swe-rex,SWE-ReX,executed_bounded_pass,5,0,3,0
+syd,Syd,executed_bounded_pass,5,0,3,0
+sysbox,Sysbox,not_attempted,0,0,0,0
+systemd-run-nspawn,systemd-run/nspawn,executed_bounded_failure,4,0,3,1
+tart,Tart,blocked_current_pc_capability,1,0,0,0
+thomaspeklak-agent-sandbox,thomaspeklak agent-sandbox,executed_bounded_pass,2,0,1,0
+torkbot-sandbox,torkbot sandbox,executed_bounded_pass,4,0,3,0
+tupper,Tupper,executed_bounded_pass,12,0,3,0
+unikraft-kraftkit,Unikraft KraftKit,executed_bounded_pass,9,0,6,0
+urunc,urunc,executed_bounded_pass,9,0,4,0
+utm,UTM,blocked_current_pc_capability,0,0,0,0
+vercel-sandbox,Vercel Sandbox,source_review_only,0,0,0,0
+vibebin,vibebin,executed_bounded_pass,16,0,7,0
+vm2,vm2,executed_bounded_pass,3,0,2,0
+wasmedge,WasmEdge,executed_bounded_pass,8,0,7,0
+wasmer,Wasmer,executed_bounded_pass,12,0,8,0
+wasmtime,Wasmtime,executed_bounded_pass,8,0,7,0
+windows-sandbox,Windows Sandbox,blocked_current_pc_capability,2,0,0,0
+workdir,Workdir,not_attempted,0,0,0,0
+workerd,workerd,executed_bounded_pass,4,0,3,0
+yolobox,yolobox,executed_bounded_pass,4,0,3,0
+youki,youki,not_attempted,0,0,0,0

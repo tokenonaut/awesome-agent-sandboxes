@@ -1,6 +1,6 @@
 # Sandbox resource directory
 
-185 catalog entries. [Choose a Sandbox](docs/choosing.md) · [Evidence](EVIDENCE.md) · [Contribute](CONTRIBUTING.md)
+185 catalog entries. [Choose a Sandbox](docs/choosing.md) · [Atlas coverage](docs/atlas-coverage.md) · [Evidence](EVIDENCE.md) · [Contribute](CONTRIBUTING.md)
 
 Inclusion does not certify security. Historical records describe specific profiles. The separate startup table has 50 gVisor trials despite its zero inventory counters.
 
@@ -34,6 +34,7 @@ Configures agent CLI sandboxes with Nix, using Bubblewrap on Linux and sandbox-e
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-bbag"></a>
@@ -44,6 +45,7 @@ Bubblewrap namespaces. [Project source](https://github.com/Bulkin/bbag)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 1 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test failed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-cage"></a>
@@ -54,6 +56,7 @@ Docker. [Project source](https://github.com/pacificsky/cage)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 1 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-cco"></a>
@@ -64,6 +67,7 @@ Wraps supported coding-agent CLIs and selects a native macOS or Linux sandbox wh
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 1 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-code-on-incus"></a>
@@ -74,6 +78,7 @@ Runs coding agents inside a Linux system container with the project mounted as a
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-container-use"></a>
@@ -84,6 +89,7 @@ Dagger container backend. [Project source](https://github.com/dagger/container-u
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-deepseek-local-sandbox"></a>
@@ -94,6 +100,7 @@ Bubblewrap/Landlock/Windows restricted child. [Project source](https://github.co
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-eordano-sandboxed-agents"></a>
@@ -104,6 +111,7 @@ gVisor/bwrap/microvm.nix/Seatbelt. [Project source](https://github.com/eordano/s
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-eveland-bwrap"></a>
@@ -114,6 +122,7 @@ Bubblewrap namespaces. [Project source](https://github.com/evelandhq/sandbox-bwr
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 1 passing, 1 failing records.
+- Atlas outcome: Scoped runtime test failed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-faern-agent-sandbox"></a>
@@ -124,6 +133,7 @@ Rootless Podman keep-id. [Project source](https://github.com/faern/agent-sandbox
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 4 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-gbrindisi-agentbox"></a>
@@ -134,6 +144,7 @@ Container privilege dropping. [Project source](https://github.com/gbrindisi/agen
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-mattolson-agent-sandbox"></a>
@@ -144,6 +155,7 @@ Docker plus proxy sidecar. [Project source](https://github.com/mattolson/agent-s
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-netclode"></a>
@@ -154,6 +166,7 @@ Kata Cloud Hypervisor via k3s. [Project source](https://github.com/angristan/net
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 3 failing records.
+- Atlas outcome: Scoped runtime test failed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-nixcage"></a>
@@ -164,6 +177,7 @@ Bubblewrap Linux. Seatbelt macOS. [Project source](https://github.com/hamidr/nix
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 5 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-open-interpreter"></a>
@@ -174,6 +188,7 @@ Code execution through a backend selected by the CLI or host application. [Proje
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Deployment: Local tool.
 - Interface: CLI.
 - Host requirements: Unknown.
@@ -190,6 +205,7 @@ Docker/remote runtime sandbox. [Project source](https://github.com/OpenHands/Ope
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-packnplay"></a>
@@ -200,6 +216,7 @@ Docker devcontainer. [Project source](https://github.com/obra/packnplay)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-python-firecracker"></a>
@@ -210,6 +227,7 @@ HTTP service for running Python in a virtual machine. [Project source](https://g
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 6 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-qwenpaw-sandbox"></a>
@@ -220,6 +238,7 @@ Bwrap/Landlock/AppContainer/restricted tokens. [Project source](https://github.c
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 2 failing records.
+- Atlas outcome: Scoped runtime test failed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-rankgnar-agent-sandbox"></a>
@@ -230,6 +249,7 @@ Bubblewrap namespaces. [Project source](https://github.com/rankgnar/agent-sandbo
 
 - Source availability: HTTP 404 on 2026-11-30.
 - Archived coverage: 0 passing, 1 failing records.
+- Atlas outcome: Scoped runtime test failed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-sculptor"></a>
@@ -240,6 +260,7 @@ Containers. [Project source](https://github.com/imbue-ai/sculptor)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 4 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-shai"></a>
@@ -250,6 +271,7 @@ Runs coding agents in a container with configurable workspace access. [Project s
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 4 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-strangeclaw"></a>
@@ -260,6 +282,7 @@ Agent execution with a Firecracker mode. [Project source](https://github.com/its
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Source review only.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-swe-agent"></a>
@@ -270,6 +293,7 @@ Docker via environment harness. [Project source](https://github.com/SWE-agent/SW
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-thomaspeklak-agent-sandbox"></a>
@@ -280,6 +304,7 @@ Rootless Podman. [Project source](https://github.com/thomaspeklak/agent-sandbox)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 1 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-yolobox"></a>
@@ -290,6 +315,7 @@ Docker container. [Project source](https://github.com/finbarr/yolobox)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 
@@ -305,6 +331,7 @@ Linux namespaces/seccomp/cgroups. [Project source](https://github.com/containers
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Execution not attempted.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-crun-vm"></a>
@@ -315,6 +342,7 @@ QEMU/KVM OCI VM. [Project source](https://github.com/containers/crun-vm)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 3 failing records.
+- Atlas outcome: Scoped runtime test failed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-firecracker-containerd"></a>
@@ -325,6 +353,7 @@ Firecracker/KVM via containerd. [Project source](https://github.com/firecracker-
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-gvisor"></a>
@@ -335,6 +364,7 @@ Userspace kernel for isolating container workloads. [Project source](https://git
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Source review only.
 - Deployment: Self-hosted.
 - Interface: OCI runtime.
 - Host requirements: Linux.
@@ -352,6 +382,7 @@ Container runtime using virtual machines, with QEMU measured in this study. [Pro
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Deployment: Self-hosted.
 - Interface: OCI runtime.
 - Host requirements: Linux, Hardware virtualization.
@@ -369,6 +400,7 @@ OCI runtime integration built on libkrun. [Project source](https://github.com/co
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Execution not attempted.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-podman"></a>
@@ -379,6 +411,7 @@ Container engine with rootless execution and virtual machines on desktop hosts. 
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-runc"></a>
@@ -389,6 +422,7 @@ OCI runtime built on Linux namespaces and resource controls. [Project source](ht
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Execution not attempted.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-sysbox"></a>
@@ -399,6 +433,7 @@ Runc-derived user namespace system containers. [Project source](https://github.c
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Execution not attempted.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-youki"></a>
@@ -409,6 +444,7 @@ Linux namespaces/seccomp/cgroups. [Project source](https://github.com/youki-dev/
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Execution not attempted.
 - Selection metadata and official setup: Unknown.
 
 
@@ -424,6 +460,7 @@ Containerd/gVisor/Firecracker/WASM/V8 listed in the research sources. [Project s
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 6 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-substrate"></a>
@@ -434,6 +471,7 @@ Execution platform with a recorded gVisor backend. [Project source](https://gith
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-agent-sandbox-platform"></a>
@@ -444,6 +482,7 @@ Kubernetes sandbox platform with a configurable RuntimeClass. [Project source](h
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 1 failing records.
+- Atlas outcome: Scoped runtime test failed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-agentscope-runtime"></a>
@@ -454,6 +493,7 @@ Docker/Kubernetes/provider backends. [Project source](https://github.com/agentsc
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 1 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-aio-sandbox"></a>
@@ -464,6 +504,7 @@ Docker container image. runtime supplied externally. [Project source](https://gi
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 1 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-beam-beta9"></a>
@@ -474,6 +515,7 @@ gVisor or runc container runtime. [Project source](https://github.com/beam-cloud
 
 - Source availability: HTTP 404 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-daytona-public-core"></a>
@@ -484,6 +526,7 @@ Container execution in the historical public core reviewed for this study. [Proj
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-docker-sandboxes"></a>
@@ -494,6 +537,7 @@ Docker-managed microVM backend version-dependent. [Project source](https://docs.
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Blocked by host capabilities.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-dormice"></a>
@@ -504,6 +548,7 @@ Docker plus gVisor. [Project source](https://github.com/BitMiracle-AI/Dormice)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-e2b-embed"></a>
@@ -514,6 +559,7 @@ Firecracker KVM. [Project source](https://github.com/e2b-dev/runtime)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-hullwork-sandbox"></a>
@@ -524,6 +570,7 @@ gVisor Kubernetes Pod. [Project source](https://github.com/hullwork/sandbox)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Setup failed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-incus"></a>
@@ -534,6 +581,7 @@ LXC shared kernel or QEMU VM. [Project source](https://github.com/lxc/incus)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 5 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-ironclaw"></a>
@@ -544,6 +592,7 @@ One-shot MCP execution with a gVisor profile in the research. [Project source](h
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 1 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-kilntainers"></a>
@@ -554,6 +603,7 @@ Provides ephemeral Linux sandboxes to agents through MCP. [Project source](https
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 5 passing, 2 failing records.
+- Atlas outcome: Scoped runtime test failed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-mitos"></a>
@@ -564,6 +614,7 @@ Firecracker-based runtime studied through a local Go module profile. [Project so
 
 - Source availability: HTTP 404 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Source review only.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-nvidia-openshell"></a>
@@ -574,6 +625,7 @@ Policy supervisor and sandbox orchestration for Docker and Kubernetes. [Project 
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 1 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-openkruise-agents"></a>
@@ -584,6 +636,7 @@ Kubernetes RuntimeClass-dependent. [Project source](https://github.com/openkruis
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 1 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-opensandbox"></a>
@@ -594,6 +647,7 @@ Sandbox execution service with a Docker profile in the research. [Project source
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 1 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Deployment: Self-hosted.
 - Interface: HTTP API.
 - Host requirements: Docker, Kubernetes.
@@ -611,6 +665,7 @@ Sandbox orchestration with a recorded Nomad and gVisor architecture. [Project so
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 5 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-sig-agent-sandbox"></a>
@@ -621,6 +676,7 @@ Kubernetes sandbox resources with runc and gVisor profiles in the research. [Pro
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Deployment: Self-hosted.
 - Interface: Kubernetes API.
 - Host requirements: Kubernetes.
@@ -638,6 +694,7 @@ Incus/LXC. [Project source](https://github.com/jgbrwn/vibebin)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 7 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 
@@ -653,6 +710,7 @@ Historical hypervisor OCI runtime. [Project source](https://github.com/clearcont
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 2 failing records.
+- Atlas outcome: Scoped runtime test failed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-ignite"></a>
@@ -663,6 +721,7 @@ Firecracker/KVM via OCI. [Project source](https://github.com/weaveworks/ignite)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 1 passing, 1 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-nabla-containers"></a>
@@ -673,6 +732,7 @@ Unikernel OCI runtime. [Project source](https://github.com/nabla-containers/runn
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-runv"></a>
@@ -683,6 +743,7 @@ Historical hypervisor OCI runtime. [Project source](https://github.com/hyperhq/r
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 4 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 
@@ -698,6 +759,7 @@ Embedded Bash implementation for agent command execution. [Project source](https
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 1 failing records.
+- Atlas outcome: Scoped runtime test failed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-conch"></a>
@@ -708,6 +770,7 @@ Runs a Bash-compatible shell in a WebAssembly sandbox using Wasmtime. [Project s
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 1 passing, 1 failing records.
+- Atlas outcome: Scoped runtime test failed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-deno"></a>
@@ -718,6 +781,7 @@ JS permission model, subprocess if explicitly granted. [Project source](https://
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-extism"></a>
@@ -728,6 +792,7 @@ WebAssembly plugin runtime for embedding extensions. [Project source](https://gi
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 7 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Deployment: Embedded.
 - Interface: Library.
 - Host requirements: Unknown.
@@ -744,6 +809,7 @@ Hardware microVM embedding WASM/Python/JS. [Project source](https://github.com/h
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-isolated-vm"></a>
@@ -754,6 +820,7 @@ V8 isolate integration for Node.js applications. [Project source](https://github
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 4 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-monty"></a>
@@ -764,6 +831,7 @@ Python interpreter for a restricted subset of the language. [Project source](htt
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 5 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-node-permission-model"></a>
@@ -774,6 +842,7 @@ Node.js runtime permissions for restricting selected capabilities. [Project sour
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-pyodide"></a>
@@ -784,6 +853,7 @@ Python compiled to WebAssembly for browser and embedded execution. [Project sour
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 1 failing records.
+- Atlas outcome: Scoped runtime test failed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-pysandbox-pypy-sandbox"></a>
@@ -794,6 +864,7 @@ PyPy interpreter sandboxing variants. [Project source](https://github.com/pypy/p
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 4 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-quickjs"></a>
@@ -804,6 +875,7 @@ Embeddable JavaScript interpreter with host-defined capabilities. [Project sourc
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-vm2"></a>
@@ -814,6 +886,7 @@ JavaScript sandbox built around Node.js contexts. [Project source](https://githu
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-wasmedge"></a>
@@ -824,6 +897,7 @@ WebAssembly runtime supporting WASI workloads. [Project source](https://github.c
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 7 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-wasmer"></a>
@@ -834,6 +908,7 @@ WebAssembly runtime supporting WASI and WASIX. [Project source](https://github.c
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 8 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-wasmtime"></a>
@@ -844,6 +919,7 @@ WebAssembly runtime with WASI capability-based access. [Project source](https://
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 7 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Deployment: Embedded, Local tool.
 - Interface: CLI, Library.
 - Host requirements: Unknown.
@@ -860,6 +936,7 @@ Cloudflare Workers runtime built around V8 isolates. [Project source](https://gi
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 
@@ -875,6 +952,7 @@ Linux process sandbox using user, mount, PID and network namespaces. [Project so
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Deployment: Local tool.
 - Interface: CLI.
 - Host requirements: Linux, Linux user namespaces.
@@ -892,6 +970,7 @@ Launches local agent processes with explicitly mounted paths. [Project source](h
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 1 failing records.
+- Atlas outcome: Scoped runtime test failed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-firejail"></a>
@@ -902,6 +981,7 @@ Namespaces/seccomp/capabilities. shared kernel. [Project source](https://github.
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 1 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-island"></a>
@@ -912,6 +992,7 @@ Landlock. [Project source](https://github.com/landlock-lsm/island)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-isolate"></a>
@@ -922,6 +1003,7 @@ Linux namespaces/chroot/cgroups. [Project source](https://github.com/ioi/isolate
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 1 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-lxc"></a>
@@ -932,6 +1014,7 @@ Linux namespaces/cgroups. [Project source](https://github.com/lxc/lxc)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-minijail"></a>
@@ -942,6 +1025,7 @@ Namespaces/seccomp/privilege separation. [Project source](https://github.com/goo
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 4 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-nsjail"></a>
@@ -952,6 +1036,7 @@ Linux process isolation using namespaces, seccomp and cgroups. [Project source](
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 4 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-proot"></a>
@@ -962,6 +1047,7 @@ Ptrace path virtualization. [Project source](https://github.com/proot-me/PRoot)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 1 passing, 1 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-runbox"></a>
@@ -972,6 +1058,7 @@ Runs processes with separate user, process, and mount namespaces. [Project sourc
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 1 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-sacre-bleu"></a>
@@ -982,6 +1069,7 @@ Seccomp/Landlock. [Project source](https://github.com/hsaliak/sacre_bleu)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 1 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-sandbox2"></a>
@@ -992,6 +1080,7 @@ Seccomp namespaces broker. [Project source](https://github.com/google/sandboxed-
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 4 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-syd"></a>
@@ -1002,6 +1091,7 @@ Seccomp user-notify and Landlock. [Project source](https://git.sr.ht/~alip/syd)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-systemd-run-nspawn"></a>
@@ -1012,6 +1102,7 @@ Systemd namespaces/seccomp/cgroups/container. [Project source](https://github.co
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 1 failing records.
+- Atlas outcome: Scoped runtime test failed.
 - Selection metadata and official setup: Unknown.
 
 
@@ -1027,6 +1118,7 @@ Apple VZ Linux VM per container. [Project source](https://github.com/apple/conta
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Blocked by host capabilities.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-banksean-sand"></a>
@@ -1037,6 +1129,7 @@ Apple Containerization. [Project source](https://github.com/banksean/sand)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Blocked by host capabilities.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-coder"></a>
@@ -1047,6 +1140,7 @@ Template-selected Docker/Kubernetes/VM. [Project source](https://github.com/code
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 1 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-devpod"></a>
@@ -1057,6 +1151,7 @@ Provider Docker/SSH/Kubernetes. [Project source](https://github.com/loft-sh/devp
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-onorbumbum-sand"></a>
@@ -1067,6 +1162,7 @@ Apple VZ/Tart Linux or macOS VM. [Project source](https://github.com/onorbumbum/
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Blocked by host capabilities.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-sbox"></a>
@@ -1077,6 +1173,7 @@ MacOS Seatbelt. [Project source](https://github.com/qweeze/sbox)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Blocked by host capabilities.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-shuru"></a>
@@ -1087,6 +1184,7 @@ Apple VZ. experimental Linux ARM64 KVM. [Project source](https://github.com/supe
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 6 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-tart"></a>
@@ -1097,6 +1195,7 @@ Apple VZ macOS/Linux VM. [Project source](https://github.com/openai/tart)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Blocked by host capabilities.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-tupper"></a>
@@ -1107,6 +1206,7 @@ Apple Containers. experimental Firecracker. [Project source](https://github.com/
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-utm"></a>
@@ -1117,6 +1217,7 @@ QEMU or Apple VZ. [Project source](https://github.com/utmapp/UTM)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Blocked by host capabilities.
 - Selection metadata and official setup: Unknown.
 
 
@@ -1132,6 +1233,7 @@ AWS managed session sandbox. [Project source](https://docs.aws.amazon.com/bedroc
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Blocked by host capabilities.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-blaxel"></a>
@@ -1142,6 +1244,7 @@ Managed sandbox. [Project source](https://docs.blaxel.ai/Sandboxes/Overview)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Blocked by host capabilities.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-cloudflare-sandbox-sdk"></a>
@@ -1152,6 +1255,7 @@ Cloudflare Containers. local Docker development. [Project source](https://github
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 5 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-codesandbox-sdk"></a>
@@ -1162,6 +1266,7 @@ Managed VM environment. [Project source](https://github.com/codesandbox/codesand
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Blocked by host capabilities.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-deno-sandbox"></a>
@@ -1172,6 +1277,7 @@ Managed microVM. [Project source](https://docs.deno.com/sandbox/)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Blocked by host capabilities.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-docker-model-runner-offload"></a>
@@ -1182,6 +1288,7 @@ Managed remote engine. [Project source](https://docs.docker.com/offload/)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Blocked by host capabilities.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-fly-sprites"></a>
@@ -1192,6 +1299,7 @@ Managed Firecracker service. [Project source](https://docs.sprites.dev/)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Blocked by host capabilities.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-hopx"></a>
@@ -1202,6 +1310,7 @@ Managed sandbox. [Project source](https://hopx.ai/)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Blocked by host capabilities.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-koyeb-sandboxes"></a>
@@ -1212,6 +1321,7 @@ Managed sandbox. [Project source](https://www.koyeb.com/docs/sandboxes)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Blocked by host capabilities.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-modal"></a>
@@ -1222,6 +1332,7 @@ Managed sandbox isolation. [Project source](https://modal.com/docs/guide/sandbox
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Blocked by host capabilities.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-northflank"></a>
@@ -1232,6 +1343,7 @@ Managed/BYOC sandbox platform. [Project source](https://northflank.com/product/s
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Source review only.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-runloop"></a>
@@ -1242,6 +1354,7 @@ Managed devboxes. [Project source](https://www.runloop.ai/)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Source review only.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-sandy"></a>
@@ -1252,6 +1365,7 @@ Firecracker/KVM. [Project source](https://github.com/Weftsh/sandy)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-vercel-sandbox"></a>
@@ -1262,6 +1376,7 @@ Managed Firecracker. [Project source](https://vercel.com/docs/vercel-sandbox)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Source review only.
 - Selection metadata and official setup: Unknown.
 
 
@@ -1277,6 +1392,7 @@ Cloud Hypervisor Linux. libkrun macOS. [Project source](https://github.com/xfeld
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 6 passing, 2 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-agent-vm-karuboniru"></a>
@@ -1287,6 +1403,7 @@ Rootless libkrun KVM plus VMM confinement. [Project source](https://github.com/k
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-agentenv"></a>
@@ -1297,6 +1414,7 @@ Firecracker/KVM. [Project source](https://github.com/kvcache-ai/AgentENV)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 8 passing, 2 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-agentsafe"></a>
@@ -1307,6 +1425,7 @@ Provides microVMs for agent workloads with per-request isolation and capability 
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Component only.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-arrakis"></a>
@@ -1317,6 +1436,7 @@ Cloud Hypervisor/KVM. [Project source](https://github.com/abshkbh/arrakis)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-avkcode-firecracker-sandbox"></a>
@@ -1327,6 +1447,7 @@ Firecracker listed in the research sources. Source availability could not be con
 
 - Source availability: Availability unverified.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-ayush-sandbox"></a>
@@ -1337,6 +1458,7 @@ Firecracker/KVM. [Project source](https://github.com/ayush6624/sandbox)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 2 failing records.
+- Atlas outcome: Scoped runtime test failed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-boxlite"></a>
@@ -1347,6 +1469,7 @@ KVM microVM. [Project source](https://github.com/boxlite-ai/boxlite)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 7 passing, 1 failing records.
+- Atlas outcome: Scoped runtime test failed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-bunkervm"></a>
@@ -1357,6 +1480,7 @@ Provides virtual-machine checkpoints for debugging and restoring agent workloads
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-celestoai-smolvm"></a>
@@ -1367,6 +1491,7 @@ Firecracker/QEMU/libkrun listed in the research sources. [Project source](https:
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-cleanroom-sporevm"></a>
@@ -1377,6 +1502,7 @@ SporeVM KVM. [Project source](https://github.com/buildkite/cleanroom)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Setup failed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-cocoon-sandbox"></a>
@@ -1387,6 +1513,7 @@ Cloud Hypervisor/KVM. [Project source](https://github.com/cocoonstack/sandbox)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-crucible"></a>
@@ -1397,6 +1524,7 @@ Firecracker/KVM. [Project source](https://github.com/gnana997/crucible)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 1 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-cubesandbox"></a>
@@ -1407,6 +1535,7 @@ RustVMM/KVM guest kernel. [Project source](https://github.com/TencentCloud/CubeS
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 1 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-flintlock"></a>
@@ -1417,6 +1546,7 @@ Firecracker/KVM lifecycle. [Project source](https://github.com/liquidmetal-dev/f
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 1 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-forkd"></a>
@@ -1427,6 +1557,7 @@ Firecracker/KVM. [Project source](https://github.com/deeplethe/forkd)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-gondolin"></a>
@@ -1437,6 +1568,7 @@ QEMU microVM. [Project source](https://github.com/earendil-works/gondolin)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-hhtpcd-firecracker-sandbox"></a>
@@ -1447,6 +1579,7 @@ Firecracker listed in the research sources. [Project source](https://github.com/
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-k7"></a>
@@ -1457,6 +1590,7 @@ Virtual machine project whose backend needs further validation. [Project source]
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Component only.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-krunvm"></a>
@@ -1467,6 +1601,7 @@ Libkrun/KVM or HVF. [Project source](https://github.com/libkrun/krunvm)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 1 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-matchlock"></a>
@@ -1477,6 +1612,7 @@ Firecracker Linux. Apple VZ macOS. [Project source](https://github.com/jingkaihe
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-microsandbox"></a>
@@ -1487,6 +1623,7 @@ Libkrun KVM. [Project source](https://github.com/superradcompany/microsandbox)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 4 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-nervos"></a>
@@ -1497,6 +1634,7 @@ Firecracker listed in the research sources. [Project source](https://github.com/
 
 - Source availability: HTTP 404 on 2026-11-30.
 - Archived coverage: 4 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-pandastack"></a>
@@ -1507,6 +1645,7 @@ Provides a self-hosted control plane for disposable Firecracker microVM sandboxe
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Source review only.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-slok-sbx"></a>
@@ -1517,6 +1656,7 @@ Firecracker/KVM. [Project source](https://github.com/slok/sbx)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Execution not attempted.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-smolvm-smol-machines"></a>
@@ -1527,6 +1667,7 @@ Libkrun KVM. [Project source](https://github.com/smol-machines/smolvm)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-torkbot-sandbox"></a>
@@ -1537,6 +1678,7 @@ Libkrun/KVM or HVF. [Project source](https://github.com/torkbot/sandbox)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-workdir"></a>
@@ -1547,6 +1689,7 @@ Firecracker execution with a jailer and a separate mock mode. [Project source](h
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Execution not attempted.
 - Selection metadata and official setup: Unknown.
 
 
@@ -1562,6 +1705,7 @@ Docker/bwrap/Seatbelt. [Project source](https://github.com/ashishb/amazing-sandb
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-anthropic-sandbox-runtime"></a>
@@ -1572,6 +1716,7 @@ Bubblewrap Linux. Seatbelt macOS. [Project source](https://github.com/anthropics
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-boxed"></a>
@@ -1582,6 +1727,7 @@ Docker/Firecracker/WASM listed in the research sources. [Project source](https:/
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-coderunner"></a>
@@ -1592,6 +1738,7 @@ Runs agent code in a local sandbox with configurable host mounts and network acc
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-srt-codex-helper"></a>
@@ -1602,6 +1749,7 @@ Bubblewrap/seccomp Linux. Windows token/AppContainer variants. [Project source](
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-dify-sandbox"></a>
@@ -1612,6 +1760,7 @@ Linux seccomp/process sandbox. [Project source](https://github.com/langgenius/di
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 5 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-fence"></a>
@@ -1622,6 +1771,7 @@ Wraps commands with configurable filesystem rules and blocks network access by d
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 4 passing, 1 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-go-judge"></a>
@@ -1632,6 +1782,7 @@ Linux namespaces/cgroups/seccomp. [Project source](https://github.com/criyle/go-
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 1 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-greywall"></a>
@@ -1642,6 +1793,7 @@ Wraps coding-agent processes on Linux and macOS with configurable filesystem, ne
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 2 failing records.
+- Atlas outcome: Scoped runtime test failed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-heimdall-sandbox"></a>
@@ -1652,6 +1804,7 @@ Bubblewrap plus Landlock Linux. Seatbelt macOS. [Project source](https://github.
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-isobox"></a>
@@ -1662,6 +1815,7 @@ gVisor Linux. AppContainer Windows. Seatbelt macOS. [Project source](https://git
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Source review only.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-judge0-ce"></a>
@@ -1672,6 +1826,7 @@ Code execution service using Isolate inside Docker. [Project source](https://git
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Deployment: Self-hosted.
 - Interface: HTTP API.
 - Host requirements: Docker, Linux.
@@ -1689,6 +1844,7 @@ Runs Linux root filesystem images using Linux namespaces and configurable bind m
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-minimal"></a>
@@ -1699,6 +1855,7 @@ Linux namespaces. macOS libkrun. [Project source](https://github.com/gominimal/m
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-nono"></a>
@@ -1709,6 +1866,7 @@ Applies filesystem access rules to local commands using operating-system sandbox
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Deployment: Local tool.
 - Interface: CLI.
 - Host requirements: Linux, macOS.
@@ -1726,6 +1884,7 @@ Runs an agent and its child processes under an explicit permission policy. [Proj
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-piston"></a>
@@ -1736,6 +1895,7 @@ Code execution service using Isolate inside Docker. [Project source](https://git
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Deployment: Self-hosted.
 - Interface: HTTP API.
 - Host requirements: Docker, Linux.
@@ -1753,6 +1913,7 @@ Landlock/seccomp/user notification shared kernel. [Project source](https://githu
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-sandlock-multikernel"></a>
@@ -1763,6 +1924,7 @@ Landlock/seccomp/user notification shared kernel. [Project source](https://githu
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 1 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-swe-rex"></a>
@@ -1773,6 +1935,7 @@ Local/Docker/remote deployment. [Project source](https://github.com/SWE-agent/SW
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 
@@ -1788,6 +1951,7 @@ SGX library OS or direct mode. [Project source](https://github.com/gramineprojec
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-inclavare-containers"></a>
@@ -1798,6 +1962,7 @@ SGX/enclave OCI runtime rune. [Project source](https://github.com/inclavare-cont
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Source review only.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-occlum"></a>
@@ -1808,6 +1973,7 @@ Intel SGX library OS. [Project source](https://github.com/occlum/occlum)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Source review only.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-unikraft-kraftkit"></a>
@@ -1818,6 +1984,7 @@ QEMU/Firecracker unikernel. [Project source](https://github.com/unikraft/kraftki
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 6 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-urunc"></a>
@@ -1828,6 +1995,7 @@ OCI-to-unikernel VMM backends. [Project source](https://github.com/urunc-dev/uru
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 4 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 
@@ -1843,6 +2011,7 @@ Filesystem layer for agent workloads. [Project source](https://github.com/tursod
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-apple-containerization"></a>
@@ -1853,6 +2022,7 @@ Swift VZ library. [Project source](https://github.com/apple/containerization)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-cloud-hypervisor"></a>
@@ -1863,6 +2033,7 @@ KVM guest kernel. seccomp/Landlock VMM confinement. [Project source](https://git
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 1 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-crosvm"></a>
@@ -1873,6 +2044,7 @@ KVM. per-device sandboxing. [Project source](https://github.com/google/crosvm)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-firecracker-go-sdk"></a>
@@ -1883,6 +2055,7 @@ Firecracker client library. [Project source](https://github.com/firecracker-micr
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-firecracker-raw"></a>
@@ -1893,6 +2066,7 @@ KVM virtual machine monitor for running microVM workloads. [Project source](http
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 1 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-hyperlight"></a>
@@ -1903,6 +2077,7 @@ KVM/MSHV/WHP microVM library. [Project source](https://github.com/hyperlight-dev
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Component only.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-libkrun"></a>
@@ -1913,6 +2088,7 @@ Library for embedding KVM and Hypervisor.framework virtual machines. [Project so
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-libkrunfw"></a>
@@ -1923,6 +2099,7 @@ Guest kernel and firmware companion to libkrun. Source availability could not be
 
 - Source availability: Availability unverified.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Component only.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-lima"></a>
@@ -1933,6 +2110,7 @@ QEMU/VZ Linux VM. [Project source](https://github.com/lima-vm/lima)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 2 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-qemu"></a>
@@ -1943,6 +2121,7 @@ KVM or TCG full system guest. [Project source](https://github.com/qemu/qemu)
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 
@@ -1958,6 +2137,7 @@ Windows token SID ACL capability boundary. [Project source](https://learn.micros
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-hcs-runhcs"></a>
@@ -1968,6 +2148,7 @@ Windows process containers or Hyper-V utility VM. [Project source](https://githu
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Blocked by host capabilities.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-hyper-v"></a>
@@ -1978,6 +2159,7 @@ Hardware VM. [Project source](https://learn.microsoft.com/windows-server/virtual
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Blocked by host capabilities.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-microsoft-mxc"></a>
@@ -1988,6 +2170,7 @@ Windows AppContainer/process containers. Linux bubblewrap backend. [Project sour
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 3 passing, 0 failing records.
+- Atlas outcome: Scoped runtime test passed.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-sandboxie-plus"></a>
@@ -1998,6 +2181,7 @@ Windows kernel-driver interception and token restrictions. [Project source](http
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Blocked by host capabilities.
 - Selection metadata and official setup: Unknown.
 
 <a name="resource-windows-sandbox"></a>
@@ -2008,6 +2192,7 @@ Hyper-V disposable Windows VM. [Project source](https://learn.microsoft.com/wind
 
 - Source availability: HTTP 200 on 2026-11-30.
 - Archived coverage: 0 passing, 0 failing records.
+- Atlas outcome: Blocked by host capabilities.
 - Selection metadata and official setup: Unknown.
 
 ## Source availability

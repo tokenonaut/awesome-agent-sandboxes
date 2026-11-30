@@ -18,6 +18,8 @@ Leave historical counters empty for newly listed projects. Existing counters com
 
 The four filter fields are arrays of distinct values. Multiple host values can represent requirements or supported profiles. Check the linked setup guide for exact combinations, versions, and prerequisites. An omitted field appears as **Unknown**, meaning the catalog has no verified value for it. Treat unsupported as a documented exclusion. Inclusion does not certify security. Documented mechanisms, historic runtime coverage and fresh measurements have different evidence in the [evidence register](../EVIDENCE.md).
 
+The dated [atlas extract](../data/atlas-coverage.csv) joins by stable ID. Its coverage is described in the [atlas notes](atlas-coverage.md). New listings outside the archived inventory have no atlas outcome.
+
 The builder renders both catalogs. Commit the outputs along with source edits. Run these commands from the repository root with Python 3.11 or later.
 
 ```sh
